@@ -8,3 +8,7 @@
 ##### Developer
 * [Addon Integration ](https://github.com/im85288/service.upnext/wiki/Addon-Integration)
 * [Skinners](https://github.com/im85288/service.upnext/wiki/Skinners)
+
+##### Information
+* [Video Addons with Integration]()
+* [Skins with Integration]()
