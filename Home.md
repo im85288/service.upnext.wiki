@@ -10,5 +10,5 @@
 * [Skinners](https://github.com/im85288/service.upnext/wiki/Skinners)
 
 ##### Information
-* [Video Addons with Integration]()
+* [Video Addons with Integration](https://github.com/im85288/service.upnext/wiki/Video-Addons-with-Integration)
 * [Skins with Integration](https://github.com/im85288/service.upnext/wiki/Skins-with-Integration)
