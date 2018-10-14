@@ -1,1 +1,1 @@
-_Up Next - im85288_
+_Up Next - provides an up next window and allows integration with other video addons
