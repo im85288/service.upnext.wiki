@@ -1,1 +1,17 @@
-Addon Integration details will go here
+- Along with being able to use the kodi database for checking on the next episode to play, this addon allows other video addons to
+    control what episode will be played next by doing the following:
+    
+    1. Prepare the data for the currently playing episode and the next episode in json format to be sent to this addon.
+       An example would be:
+       
+       ``
+       {u'next_episode': {u'rating': 7.7999999999999998, u'tvshowid': u'The 100', u'art': {u'tvshow.fanart': u'http://192.168.1.247:8096/emby/Items/07968afa2b6d4eca40858c40160812a8/Images/Backdrop/0?Format=original&Tag=ce96cb9b8cf7d0a0d6b0ee7172ca30af', u'thumb': u'http://192.168.1.247:8096/emby/Items/8c37dcb8c667074c8a88aa31161a1793/Images/Primary/0?Format=original&Tag=2bca409cd76753e5845e214714954b79', u'tvshow.clearart': u'http://192.168.1.247:8096/emby/Items/07968afa2b6d4eca40858c40160812a8/Images/Art/0?Format=original&Tag=', u'tvshow.landscape': u'http://192.168.1.247:8096/emby/Items/07968afa2b6d4eca40858c40160812a8/Images/Thumb/0?Format=original&Tag=0f8f77d92a72731c02ccb8f7485cc179', u'tvshow.poster': u'http://192.168.1.247:8096/emby/Items/07968afa2b6d4eca40858c40160812a8/Images/Primary/0?Format=original&Tag=531935b1702a4bbcfccfe71da9297928', u'tvshow.clearlogo': u'http://192.168.1.247:8096/emby/Items/07968afa2b6d4eca40858c40160812a8/Images/Logo/0?Format=original&Tag=6e39bb648c04fcbe0019b7ab77c4d8eb'}, u'plot': None, u'season': 4, u'title': u'The Tinder Box', u'episodeid': u'8c37dcb8c667074c8a88aa31161a1793', u'firstaired': 2017, u'playinfo': {u'item_id': u'8c37dcb8c667074c8a88aa31161a1793', u'auto_resume': False, u'force_transcode': False}, u'episode': 5, u'playcount': 0, u'id': u'embycon', u'showtitle': u'The 100'}, u'current_episode': {u'rating': 7.7999999999999998, u'tvshowid': u'The 100', u'art': {u'tvshow.fanart': u'http://192.168.1.247:8096/emby/Items/07968afa2b6d4eca40858c40160812a8/Images/Backdrop/0?Format=original&Tag=ce96cb9b8cf7d0a0d6b0ee7172ca30af', u'thumb': u'http://192.168.1.247:8096/emby/Items/2247b775d14fe48ec5e8fd3919458dba/Images/Primary/0?Format=original&Tag=8c4d8082aaa3220e281282ddba5faa3d', u'tvshow.clearart': u'http://192.168.1.247:8096/emby/Items/07968afa2b6d4eca40858c40160812a8/Images/Art/0?Format=original&Tag=', u'tvshow.landscape': u'http://192.168.1.247:8096/emby/Items/07968afa2b6d4eca40858c40160812a8/Images/Thumb/0?Format=original&Tag=0f8f77d92a72731c02ccb8f7485cc179', u'tvshow.poster': u'http://192.168.1.247:8096/emby/Items/07968afa2b6d4eca40858c40160812a8/Images/Primary/0?Format=original&Tag=531935b1702a4bbcfccfe71da9297928', u'tvshow.clearlogo': u'http://192.168.1.247:8096/emby/Items/07968afa2b6d4eca40858c40160812a8/Images/Logo/0?Format=original&Tag=6e39bb648c04fcbe0019b7ab77c4d8eb'}, u'plot': u'DirectPlay\nContinued struggles with leadership and trust in Arkadia and Polis take violent turns while Abby leads a team to a distant location hoping to find answers.', u'season': 4, u'title': u'A Lie Guarded', u'episodeid': u'2247b775d14fe48ec5e8fd3919458dba', u'firstaired': 2017, u'playinfo': {u'item_id': u'2247b775d14fe48ec5e8fd3919458dba', u'auto_resume': False, u'force_transcode': False}, u'episode': 4, u'playcount': 0, u'id': u'embycon', u'showtitle': u'The 100'}}
+       ``
+       
+       
+    
+    
+      * current addons with integration:
+    
+      - EmbyCon
+      - Emby For Kodi
