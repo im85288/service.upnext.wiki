@@ -12,4 +12,4 @@ Or more complicated such as:
    play_info["auto_resume"] = False
    play_info["force_transcode"] = False```
 
-The choice is yours, the play_info data is what gets to your addon when playback is requested.
+The choice is yours, the play_info data is what gets [returned](https://github.com/im85288/service.upnext/wiki/Responding-to-Play) to your addon when playback is requested.
