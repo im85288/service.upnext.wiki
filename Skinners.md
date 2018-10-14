@@ -1,5 +1,3 @@
-# Skinning
-
 There are four skin xml files **script-upnext-upnext.xml**, **script-upnext-upnext-simple.xml**, **script-upnext-stillwatching.xml** and **script-upnext-stillwatching-simple.xml** located in default/1080i/ 
 
 Simply copy the versions you want to adjust to your skin folder and adjust it how you like it.
