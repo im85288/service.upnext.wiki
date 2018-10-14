@@ -1,4 +1,4 @@
-At some point the up next addon will send a message instructing your addon to react to the play-info data that was supplied in the [required data](https://github.com/im85288/service.upnext/wiki/Data-to-Send)
+At some point the up next addon will send a message instructing your addon to react to the [play-info](https://github.com/im85288/service.upnext/wiki/Play-Info) data that was supplied in the [required data](https://github.com/im85288/service.upnext/wiki/Data-to-Send)
 
 Your addon should register a listener to this event by doing something along the lines of:
 
