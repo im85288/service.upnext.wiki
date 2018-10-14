@@ -12,4 +12,4 @@ Your play_action method will have the data (the [play info](https://github.com/i
 
 Once the data is received playback of the next episode can proceed normally by getting the item_id, for example:
 
-    ```play_id = data["item_id"]```
+```play_id = data["item_id"]```
