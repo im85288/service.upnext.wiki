@@ -4,6 +4,8 @@ The json object must contain two items, one called current_episode and the other
 
 Below we would send **next_info** to the up next addon using Addon Signals.
 
+The **play_info** attribute is what will be sent back to your addon and can contain any json
+
 To do so simply call this line (best done onPlaybackStarted):
 
 ```AddonSignals.sendSignal("upnext_data", next_info, source_id="upnextprovider")``` 
