@@ -12,9 +12,9 @@ To do so simply call this line (best done onPlaybackStarted):
 
 ```AddonSignals.sendSignal("upnext_data", next_info, source_id="upnextprovider")``` 
 
-For example:
+For example (all keys are mandatory even if the values are empty)
 
-```current_episode = {}
+``` current_episode = {}
     current_episode["episodeid"] = item_details.id
     current_episode["tvshowid"] = item_details.series_name
     current_episode["title"] = item_details.name
@@ -37,7 +37,7 @@ For example:
     play_info["auto_resume"] = False
     play_info["force_transcode"] = False
     current_episode["playinfo"] = play_info
-    current_episode["id"] = "youraddonid"
+    current_episode["id"] = "plugin.video.random”
 
 
     next_episode = {}
@@ -63,7 +63,7 @@ For example:
     play_info["auto_resume"] = False
     play_info["force_transcode"] = False
     next_episode["playinfo"] = play_info
-    next_episode["id"] = "youraddonid"
+    next_episode["id"] = "plugin.video.random"
 
 
     next_info = {
