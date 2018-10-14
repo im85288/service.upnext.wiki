@@ -38,6 +38,7 @@ For example (all keys are mandatory even if the values are empty)
     play_info["force_transcode"] = False
     current_episode["playinfo"] = play_info
     current_episode["id"] = "plugin.video.random”
+
     next_episode = {}
     next_episode["episodeid"] = next_item_details.id
     next_episode["tvshowid"] = next_item_details.series_name
@@ -61,7 +62,7 @@ For example (all keys are mandatory even if the values are empty)
     play_info["auto_resume"] = False
     play_info["force_transcode"] = False
     next_episode["playinfo"] = play_info
-    next_episode["id"] = "plugin.video.random"
+    next_episode["id"] = "**plugin.video.random**"
 
     next_info = {
         "current_episode": current_episode,
