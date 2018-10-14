@@ -14,7 +14,7 @@ To do so simply call this line (best done onPlaybackStarted):
 
 For example (all keys are mandatory even if the values are empty)
 
-``` current_episode = {}
+```current_episode = {}
     current_episode["episodeid"] = item_details.id
     current_episode["tvshowid"] = item_details.series_name
     current_episode["title"] = item_details.name
