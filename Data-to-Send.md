@@ -61,3 +61,8 @@ For example:
         "next_episode": next_episode
     }```
 
+Here we would send **next_info** to the up next addon using Addon Signals.
+
+To do so simply call this line (best done onPlaybackStarted):
+
+```AddonSignals.sendSignal("upnext_data", next_info, source_id="upnextprovider")``` 
