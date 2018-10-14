@@ -12,7 +12,7 @@ To do so simply call this line (best done onPlaybackStarted):
 
 `AddonSignals.sendSignal("upnext_data", next_info, source_id="upnextprovider")`
 
-For example (all keys are mandatory even if the values are empty)
+For example (**all** keys are mandatory even if the values are empty)
 
     current_episode = {}
     current_episode["episodeid"] = item_details.id
@@ -62,7 +62,7 @@ For example (all keys are mandatory even if the values are empty)
     play_info["auto_resume"] = False
     play_info["force_transcode"] = False
     next_episode["playinfo"] = play_info
-    next_episode["id"] = "**plugin.video.random**"
+    next_episode["id"] = "plugin.video.random"
 
     next_info = {
         "current_episode": current_episode,
