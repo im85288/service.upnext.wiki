@@ -8,8 +8,8 @@
 ##### Developer
 * [Addon Integration ](https://github.com/im85288/service.upnext/wiki/Addon-Integration)
     * [Data to Send](https://github.com/im85288/service.upnext/wiki/Data-to-Send)
-    * [Play Info](https://github.com/im85288/service.upnext/wiki/Play-Info)
-    * [Addon Identifier](https://github.com/im85288/service.upnext/wiki/Addon-Identifier)
+        * [Play Info](https://github.com/im85288/service.upnext/wiki/Play-Info)
+        * [Addon Identifier](https://github.com/im85288/service.upnext/wiki/Addon-Identifier)
     * [Responding to Play](https://github.com/im85288/service.upnext/wiki/Responding-to-Play)
 * [Skinners](https://github.com/im85288/service.upnext/wiki/Skinners)
 
