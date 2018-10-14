@@ -1,4 +1,4 @@
-The ```play_info``` key of the current_episode and next_episode should contain information that allows your addon to playback that particular episode.
+The `play_info` key of the `current_episode` and `next_episode` should contain information that allows your addon to playback that particular episode.
 
 That may be as simple as:
 
