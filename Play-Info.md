@@ -2,8 +2,7 @@ The ```play_info``` member of the current_episode and next_episode should contai
 
 That may be as simple as:
 
-```play_info = {}
-   play_info["item_id"] = next_item_details.id```
+```play_info = {} play_info["item_id"] = next_item_details.id```
 
 Or more complicated such as:
 
