@@ -2,7 +2,7 @@ The following data in json format should be sent to the up next addon preferably
 
 The json object must contain two items, one called `current_episode` and the other called `next_episode`. 
 
-Below we would send `**next_info**` to the up next addon using Addon Signals.
+Below we would send `next_info` to the up next addon using Addon Signals.
 
 The [play-info](https://github.com/im85288/service.upnext/wiki/Play-Info) key is what will be sent back to your addon and can contain any json
 
