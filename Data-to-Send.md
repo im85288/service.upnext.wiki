@@ -35,7 +35,7 @@ For example:
     play_info["auto_resume"] = False
     play_info["force_transcode"] = False
     current_episode["playinfo"] = play_info
-    current_episode["id"] = "embycon"
+    current_episode["id"] = "youraddonid"
 
 
     next_episode = {}
@@ -61,7 +61,7 @@ For example:
     play_info["auto_resume"] = False
     play_info["force_transcode"] = False
     next_episode["playinfo"] = play_info
-    next_episode["id"] = "embycon"
+    next_episode["id"] = "youraddonid"
 
 
     next_info = {
