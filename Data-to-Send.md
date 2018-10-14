@@ -10,7 +10,7 @@ The [id](https://github.com/im85288/service.upnext/wiki/Addon-Identifier) key is
 
 To do so simply call this line (best done onPlaybackStarted):
 
-```AddonSignals.sendSignal("upnext_data", next_info, source_id="upnextprovider")``` 
+`AddonSignals.sendSignal("upnext_data", next_info, source_id="upnextprovider")`
 
 For example (all keys are mandatory even if the values are empty)
 
