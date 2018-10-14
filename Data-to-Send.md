@@ -2,6 +2,12 @@ The following data in json format should be sent to the up next addon preferably
 
 The json object must contain two items, one called current_episode and the other called next_episode. 
 
+Below we would send **next_info** to the up next addon using Addon Signals.
+
+To do so simply call this line (best done onPlaybackStarted):
+
+```AddonSignals.sendSignal("upnext_data", next_info, source_id="upnextprovider")``` 
+
 For example:
 
 ```current_episode = {}
