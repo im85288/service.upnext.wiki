@@ -4,7 +4,7 @@ Your addon should register a listener to this event by doing something along the
 
 ```AddonSignals.registerSlot('plugin.video.random', 'play_action', self.play_action)```
 
-Where the first parameter must be [addon identifier](https://github.com/im85288/service.upnext/wiki/Addon-Identifier) that was supplied in the [data to send](https://github.com/im85288/service.upnext/wiki/Data-to-Send) section.
+Where the **first** parameter must be [addon identifier](https://github.com/im85288/service.upnext/wiki/Addon-Identifier) that was supplied in the [data to send](https://github.com/im85288/service.upnext/wiki/Data-to-Send) section.
 
 Your play_action method will have the data (the [play info](https://github.com/im85288/service.upnext/wiki/Play-Info)) sent from the up next addon and be called when it's time to play the episode, eg.
 
