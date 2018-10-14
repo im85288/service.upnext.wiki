@@ -9,7 +9,8 @@
 * [Addon Integration ](https://github.com/im85288/service.upnext/wiki/Addon-Integration)
     * [Data to Send]()
     * [Play Info]()
-    * [Addon Identifier]()
+    * [Addon Identifier](https://github.com/im85288/service.upnext/wiki/Addon-Identifier)
+    * [Responding to Play]()
 * [Skinners](https://github.com/im85288/service.upnext/wiki/Skinners)
 
 ##### Information
