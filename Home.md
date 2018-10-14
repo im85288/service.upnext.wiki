@@ -11,4 +11,4 @@
 
 ##### Information
 * [Video Addons with Integration]()
-* [Skins with Integration]()
+* [Skins with Integration](https://github.com/im85288/service.upnext/wiki/Skins-with-Integration)
