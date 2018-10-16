@@ -6,11 +6,12 @@ Below we would send `next_info` to the up next addon using Addon Signals.
 
 The [play-info](https://github.com/im85288/service.upnext/wiki/Play-Info) key is what will be sent back to your addon and can contain any json
 
-The [id](https://github.com/im85288/service.upnext/wiki/Addon-Identifier) key is what will be used to register via Addon Signals to [respond](https://github.com/im85288/service.upnext/wiki/Responding-to-Play) to play the next episode.
-
 To do so simply call this line (best done onPlaybackStarted):
 
-`AddonSignals.sendSignal("upnext_data", next_info, source_id="upnextprovider")`
+`AddonSignals.sendSignal("upnext_data", next_info, source_id="plugin.video.random")`
+
+The [source_id](https://github.com/im85288/service.upnext/wiki/Addon-Identifier) key is what will be used to register via Addon Signals to [respond](https://github.com/im85288/service.upnext/wiki/Responding-to-Play) to play the next episode.
+
 
 For example (**all** keys are mandatory even if the values are empty)
 
@@ -32,7 +33,6 @@ For example (**all** keys are mandatory even if the values are empty)
     current_episode["episode"] = item_details.episode_number
     current_episode["rating"] = item_details.critic_rating
     current_episode["firstaired"] = item_details.year
-    current_episode["id"] = "plugin.video.random”
 
     next_episode = {}
     next_episode["episodeid"] = next_item_details.id
@@ -52,7 +52,6 @@ For example (**all** keys are mandatory even if the values are empty)
     next_episode["episode"] = next_item_details.episode_number
     next_episode["rating"] = next_item_details.critic_rating
     next_episode["firstaired"] = next_item_details.year
-    next_episode["id"] = "plugin.video.random"
     
     play_info = {}
     play_info["item_id"] = next_item_details.id
