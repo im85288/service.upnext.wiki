@@ -5,3 +5,5 @@ Other video addons that provide playback of episodes can take control of the up 
 2. You will use addon signals to send the [required data](https://github.com/im85288/service.upnext/wiki/Data-to-Send) to this addon and [respond](https://github.com/im85288/service.upnext/wiki/Responding-to-Play) when this addon instructs your addon to play the next episode.
 
 That complete's the integration! Be sure to update us if your addon supports up next and it will be added to the [list](https://github.com/im85288/service.upnext/wiki/Video-Addons-with-Integration).
+
+Note - the use of Addon Signals is optional, for developers who do not want to use it they can set up the monitoring of messages internally in their addon (for examples see the source code)
