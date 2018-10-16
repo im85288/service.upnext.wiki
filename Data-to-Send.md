@@ -1,6 +1,6 @@
 The following data in json format should be sent to the up next addon preferably as soon as playback begins and at the very worst about 5 minutes before the end of playback. This information should only be sent when the current item being played is an episode and there is an episode to watch next for that tv show. 
 
-The json object must contain two items, one called `current_episode` and the other called `next_episode`. 
+The json object must contain three items, one called `current_episode` the other called `next_episode` and one for `play-info`. 
 
 Below we would send `next_info` to the up next addon using Addon Signals.
 
@@ -32,11 +32,6 @@ For example (**all** keys are mandatory even if the values are empty)
     current_episode["episode"] = item_details.episode_number
     current_episode["rating"] = item_details.critic_rating
     current_episode["firstaired"] = item_details.year
-    play_info = {}
-    play_info["item_id"] = item_details.id
-    play_info["auto_resume"] = False
-    play_info["force_transcode"] = False
-    current_episode["playinfo"] = play_info
     current_episode["id"] = "plugin.video.random”
 
     next_episode = {}
@@ -57,14 +52,14 @@ For example (**all** keys are mandatory even if the values are empty)
     next_episode["episode"] = next_item_details.episode_number
     next_episode["rating"] = next_item_details.critic_rating
     next_episode["firstaired"] = next_item_details.year
+    next_episode["id"] = "plugin.video.random"
+    
     play_info = {}
     play_info["item_id"] = next_item_details.id
     play_info["auto_resume"] = False
     play_info["force_transcode"] = False
-    next_episode["playinfo"] = play_info
-    next_episode["id"] = "plugin.video.random"
-
     next_info = {
         "current_episode": current_episode,
-        "next_episode": next_episode
+        "next_episode": next_episode,
+        "play_info": play_info
     }
