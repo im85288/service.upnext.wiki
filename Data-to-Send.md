@@ -1,6 +1,6 @@
 The following data in json format should be sent to the up next addon preferably as soon as playback begins and at the very worst about 5 minutes before the end of playback. This information should only be sent when the current item being played is an episode and there is an episode to watch next for that tv show. 
 
-The json object must contain three items, one called `current_episode` the other called `next_episode` and one for `play-info`. 
+The json object must contain three items, one called `current_episode` the other called `next_episode` (for details of the required fields see [episode Details](https://github.com/im85288/service.upnext/wiki/Episode-Details)) and one for `play-info`. 
 
 Below we would send `next_info` to the up next addon using Addon Signals.
 
