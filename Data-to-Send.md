@@ -15,7 +15,7 @@ The [source_id](https://github.com/im85288/service.upnext/wiki/Addon-Identifier)
 
 For example (**all** keys are mandatory even if the values are empty)
 
-    current_episode = {}
+   'current_episode = {}
     current_episode["episodeid"] = item_details.id
     current_episode["tvshowid"] = item_details.series_name
     current_episode["title"] = item_details.name
@@ -55,10 +55,9 @@ For example (**all** keys are mandatory even if the values are empty)
     
     play_info = {}
     play_info["item_id"] = next_item_details.id
-    play_info["auto_resume"] = False
-    play_info["force_transcode"] = False
+
     next_info = {
         "current_episode": current_episode,
         "next_episode": next_episode,
         "play_info": play_info
-    }
+    }'
