@@ -17,7 +17,7 @@ For example (**all** keys are mandatory even if the values are empty)
 
    'current_episode = {}
     current_episode["episodeid"] = item_details.id
-    current_episode["tvshowid"] = item_details.series_name
+    current_episode["tvshowid"] = item_details.series_id
     current_episode["title"] = item_details.name
     current_episode["art"] = {}
     current_episode["art"]["tvshow.poster"] = item_details.art.get('tvshow.poster', '')
