@@ -8,11 +8,11 @@ The simple versions are shown when the corresponding setting is selected by the 
 
 When any of the windows are showing the following window home property will be filled and emptied when it is not showing: `Window(home).Property(service.upnext.dialog)`
 
-* script-upnext-upnext.xml and script-upnext-upnext-simple.xml
+* `script-upnext-upnext.xml` and `script-upnext-upnext-simple.xml`
     * 3012 - Watch Now Button
     * 3013 - Cancel Button
           
-* script-upnext-stillwatching.xml and script-upnext-stillwatching-simple.xml
+* `script-upnext-stillwatching.xml` and `script-upnext-stillwatching-simple.xml`
     * 4012 - Continue Watching Button
     * 4013 - Cancel Button
           
