@@ -1,3 +1,9 @@
+## Up Next
+
+This addon aims to replicate the binge watching facility made famous by various other applications. 
+
+In essence what this means is a window is shown to the user when a subsequent episode is available to be played. This allows auto playback of episodes in a season.
+
 ##### Addon Settings
 
 * simple/fancy mode - by default the windows are in fancy mode, but a simpler version can be selected to be shown * in the settings.
