@@ -2,9 +2,9 @@ There are four skin xml files **script-upnext-upnext.xml**, **script-upnext-upne
 
 Simply copy the versions you want to adjust to your skin folder and adjust it how you like it.
 
-To assist with skinning there is a **developer mode** setting in the settings which will show the selected window (up next/stillwatching) immediately upon playback (showing simple/fancy from the settings) using the currently playing episode  and will simply close when any of the buttons are pressed.
+To assist with skinning there is a **developer mode** setting in the settings which will show the selected window (up next/upnextsimple/stillwatching/stillwatchingsimple) immediately upon playback of any media using dummy data and will simply close when any of the buttons are pressed.
 
-The simple versions are shown when the corresponding setting is selected by the user on the addon settings
+The simple versions are shown when the corresponding setting is selected by the user in the addon settings
 
 * script-upnext-upnext.xml and script-upnext-upnext-simple.xml
     * 3012 - Watch Now Button
