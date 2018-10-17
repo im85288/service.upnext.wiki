@@ -6,7 +6,7 @@ To assist with skinning there is a **developer mode** setting in the settings wh
 
 The simple versions are shown when the corresponding setting is selected by the user in the addon settings
 
-When any of the windows are showing the following window home property will be filled and emptied when it is not showing: 'Window(home).Property(service.upnext.dialog)'
+When any of the windows are showing the following window home property will be filled and emptied when it is not showing: `Window(home).Property(service.upnext.dialog)`
 
 * script-upnext-upnext.xml and script-upnext-upnext-simple.xml
     * 3012 - Watch Now Button
