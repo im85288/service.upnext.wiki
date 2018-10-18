@@ -34,7 +34,6 @@ For example (**all** keys are mandatory even if the values are empty)
     current_episode["episode"] = item_details.episode_number
     current_episode["rating"] = item_details.critic_rating
     current_episode["firstaired"] = item_details.year
-
     next_episode = {}
     next_episode["episodeid"] = next_item_details.id
     next_episode["tvshowid"] = next_item_details.series_name
