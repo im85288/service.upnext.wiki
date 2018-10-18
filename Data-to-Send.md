@@ -13,9 +13,8 @@ To do so simply call this line (best done onPlaybackStarted):
 The [source_id](https://github.com/im85288/service.upnext/wiki/Addon-Identifier) key is what will be used to register via Addon Signals to [respond](https://github.com/im85288/service.upnext/wiki/Responding-to-Play) to play the next episode.
 
 
-For example (**all** keys are mandatory even if the values are empty)
+For example (**all** keys are mandatory even if the values are empty)`
 
- `
     current_episode = {}
     current_episode["episodeid"] = item_details.id
     current_episode["tvshowid"] = item_details.series_id
@@ -34,6 +33,7 @@ For example (**all** keys are mandatory even if the values are empty)
     current_episode["episode"] = item_details.episode_number
     current_episode["rating"] = item_details.critic_rating
     current_episode["firstaired"] = item_details.year
+
     next_episode = {}
     next_episode["episodeid"] = next_item_details.id
     next_episode["tvshowid"] = next_item_details.series_name
