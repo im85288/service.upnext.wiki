@@ -4,7 +4,17 @@ This addon aims to replicate the binge watching facility made famous by various 
 
 In essence what this means is a window is shown to the user when a subsequent episode is available to be played. This allows auto playback of episodes in a season.
 
+###### Up Next Fancy (Default)
 ![](https://github.com/im85288/service.upnext/blob/master/resources/screenshot-01.jpg)
+
+###### Up Next Simple
+![](https://github.com/im85288/service.upnext/blob/master/resources/screenshot-02.jpg)
+
+###### Still Watching Fancy (Default)
+![](https://github.com/im85288/service.upnext/blob/master/resources/screenshot-03.jpg)
+
+###### Still Watching Simple (Default)
+![](https://github.com/im85288/service.upnext/blob/master/resources/screenshot-04.jpg)
 
 ##### Addon Settings
 
