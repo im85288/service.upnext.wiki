@@ -1,9 +1,9 @@
 There are four skin xml files
 
-1. **script-upnext-upnext.xml**
-2. **script-upnext-upnext-simple.xml**
-3. **script-upnext-stillwatching.xml**
-4. **script-upnext-stillwatching-simple.xml**
+1. [script-upnext-upnext.xml](https://github.com/im85288/service.upnext/blob/master/resources/skins/default/1080i/script-upnext-upnext.xml)
+2. [script-upnext-upnext-simple.xml](https://github.com/im85288/service.upnext/blob/master/resources/skins/default/1080i/script-upnext-upnext-simple.xml)
+3. [script-upnext-stillwatching.xml](https://github.com/im85288/service.upnext/blob/master/resources/skins/default/1080i/script-upnext-stillwatching.xml)
+4. [script-upnext-stillwatching-simple.xml](https://github.com/im85288/service.upnext/blob/master/resources/skins/default/1080i/script-upnext-stillwatching-simple.xml)
 
 Simply copy the versions you want to adjust to your skin folder and adjust it how you like it.
 
