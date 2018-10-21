@@ -8,4 +8,4 @@ If you encounter a bug you would like to report please follow the steps below
 
 * Locate the kodi [log](https://kodi.wiki/view/Log_file/Advanced#Location) and upload it to a [Paste](https://paste.kodi.tv) site. Copy the link in the address bar.
 
-* Finally [Create]() a new Issue with as much detail as possible, including the version of the addon, platform etc along with a link to the debug log created in the previous steps.
+* Finally [Create](https://github.com/im85288/service.upnext/issues/new) a new Issue with as much detail as possible, including the version of the addon, platform etc along with a link to the debug log created in the previous steps.
