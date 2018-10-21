@@ -6,6 +6,6 @@ If you encounter a bug you would like to report please follow the steps below
 
 * Restart Kodi and capture the bug you would like to report in the kodi log
 
-* Locate the kodi [log](https://kodi.wiki/view/Log_file/Advanced#Location) (search for the section 3.1 Location) and upload it to a [Paste](https://paste.kodi.tv) site. Copy the link in the address bar.
+* Locate the kodi [log](https://kodi.wiki/view/Log_file/Advanced#Location) (search for the section _3.1 Location_) and upload it to a [Paste](https://paste.kodi.tv) site. Copy the link in the address bar.
 
-* Finally [Create](https://github.com/im85288/service.upnext/issues/new) a new Issue with as much detail as possible, including the version of the addon, platform etc along with a link to the debug log created in the previous steps.
+* Finally [Submit](https://github.com/im85288/service.upnext/issues/new) a new Issue with as much detail as possible, including the version of the addon, platform etc along with a link to the debug log created in the previous steps.
