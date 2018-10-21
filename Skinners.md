@@ -1,8 +1,15 @@
-There are four skin xml files **script-upnext-upnext.xml**, **script-upnext-upnext-simple.xml**, **script-upnext-stillwatching.xml** and **script-upnext-stillwatching-simple.xml** located in default/1080i/ 
+There are four skin xml files
+
+1. **script-upnext-upnext.xml**
+2. **script-upnext-upnext-simple.xml**
+3. **script-upnext-stillwatching.xml**
+4. **script-upnext-stillwatching-simple.xml**
 
 Simply copy the versions you want to adjust to your skin folder and adjust it how you like it.
 
-To assist with skinning there is a **developer mode** setting in the settings which will show the selected window (up next/upnextsimple/stillwatching/stillwatchingsimple) immediately upon playback of any media using dummy data and will simply close when any of the buttons are pressed.
+To assist with skinning there is a **developer mode** setting in the settings which will show the selected window (up next/upnextsimple/stillwatching/stillwatchingsimple) immediately upon playback of any media using dummy data (Game of Thrones) and will simply close when any of the buttons are pressed.
+
+![](https://github.com/im85288/service.upnext/blob/master/resources/upnext-developer.jpg)
 
 The simple versions are shown when the corresponding setting is selected by the user in the addon settings
 
