@@ -35,3 +35,6 @@ In essence what this means is a window is shown to the user when a subsequent ep
 ##### Information
 * [Video Addons with Integration](https://github.com/im85288/service.upnext/wiki/Video-Addons-with-Integration)
 * [Skins with Integration](https://github.com/im85288/service.upnext/wiki/Skins-with-Integration)
+
+##### Bugs
+* [Report a Bug](https://github.com/im85288/service.upnext/wiki/Report-a-Bug)
