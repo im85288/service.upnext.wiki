@@ -19,10 +19,12 @@ When any of the windows are showing the following window home property will be f
 * `script-upnext-upnext.xml` and `script-upnext-upnext-simple.xml`
     * 3012 - Watch Now Button
     * 3013 - Cancel Button
+    * 3014 - Progress Control Timer Countdown
           
 * `script-upnext-stillwatching.xml` and `script-upnext-stillwatching-simple.xml`
     * 4012 - Continue Watching Button
     * 4013 - Cancel Button
+    * 4014 - Progress Control Timer Countdown
           
 * Various Window Propertys are available including
     * Window.Property(fanart) - tvshow fanart
