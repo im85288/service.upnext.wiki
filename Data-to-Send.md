@@ -14,9 +14,9 @@ The [source_id](https://github.com/im85288/service.upnext/wiki/Addon-Identifier)
 
 ###### Notification Time (Optional)
 Some addons may know exactly when the notification should be shown (eg. they are aware of when the credits start)
-This notification time (in seconds) can be sent across with the data.
+This notification time (in seconds before the end) can be sent across with the data.
 
-`notification_time = 60`
+`notification_time = 30` // popup will happen 30 seconds before the end of the current episode
 
 For example (**all** keys are mandatory even if the values are empty)`
 
