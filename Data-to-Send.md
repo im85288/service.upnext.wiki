@@ -12,6 +12,11 @@ To do so simply call this line (best done onPlaybackStarted):
 
 The [source_id](https://github.com/im85288/service.upnext/wiki/Addon-Identifier) key is what will be used to register via Addon Signals to [respond](https://github.com/im85288/service.upnext/wiki/Responding-to-Play) to play the next episode.
 
+###### Notification Time (Optional)
+Some addons may know exactly when the notification should be shown (eg. they are aware of when the credits start)
+This notification time (in seconds) can be sent across with the data.
+
+`notification_time = 60`
 
 For example (**all** keys are mandatory even if the values are empty)`
 
@@ -59,5 +64,6 @@ For example (**all** keys are mandatory even if the values are empty)`
     next_info = {
         "current_episode": current_episode,
         "next_episode": next_episode,
-        "play_info": play_info
+        "play_info": play_info,
+        "notification_time": notification_time   // note this is optional
     }`
