@@ -22,9 +22,9 @@ When any of the windows are showing the following window home property will be f
     * 3014 - Progress Control Timer Countdown
           
 * `script-upnext-stillwatching.xml` and `script-upnext-stillwatching-simple.xml`
-    * 4012 - Continue Watching Button
-    * 4013 - Cancel Button
-    * 4014 - Progress Control Timer Countdown
+    * 3012 - Continue Watching Button
+    * 3013 - Cancel Button
+    * 3014 - Progress Control Timer Countdown
           
 * Various Window Propertys are available including
     * Window.Property(fanart) - tvshow fanart
