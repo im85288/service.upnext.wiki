@@ -1,6 +1,6 @@
 If you encounter a bug you would like to report please follow the steps below
 
-* Change the up next addon setting Log Level to Debug (found in the services section of my addons)
+* Change the up next addon setting Log Level to **Debug** (found in the services section of my addons)
 
 ###### Addon Settings
 ![](https://github.com/im85288/service.upnext/blob/master/resources/upnext-settings.jpg)
