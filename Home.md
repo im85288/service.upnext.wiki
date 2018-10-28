@@ -13,7 +13,7 @@ In essence what this means is a window is shown to the user when a subsequent ep
 ###### Still Watching Fancy (Default)
 ![](https://github.com/im85288/service.upnext/blob/master/resources/screenshot-03.jpg)
 
-###### Still Watching Simple (Default)
+###### Still Watching Simple
 ![](https://github.com/im85288/service.upnext/blob/master/resources/screenshot-04.jpg)
 
 ##### Addon Settings
