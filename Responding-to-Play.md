@@ -10,7 +10,7 @@ Your addon should register a listener to this event by doing something along the
 
 Where the **first** parameter must be _upnextprovider_ and the **second** parameter must be the string identified above
 
-Your play_action method will have the data (the [play info](https://github.com/im85288/service.upnext/wiki/Play-Info)) sent from the up next addon and be called when it's time to play the episode, eg.
+Your `play_action` method will have the [data](https://github.com/im85288/service.upnext/wiki/Play-Info) sent from the up next addon and be called when it's time to play the episode, eg.
 
 ```def play_action(self, data):```
 
