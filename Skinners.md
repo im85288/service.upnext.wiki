@@ -29,7 +29,7 @@ When any of the windows are showing the following window home property will be f
 * Various Window Propertys are available including
     * Window.Property(fanart) - tvshow fanart
     * Window.Property(clearlogo) - tvshow clearlogo
-    * Window.Property(clearart) - tvshow banner
+    * Window.Property(clearart) - tvshow clearart
     * Window.Property(landscape) - tvshow landscape
     * Window.Property(poster) - tvshow poster
     * Window.Property(thumb) - thumb
