@@ -38,6 +38,7 @@ For example (**all** keys are mandatory even if the values are empty)`
     current_episode["episode"] = item_details.episode_number
     current_episode["rating"] = item_details.critic_rating
     current_episode["firstaired"] = item_details.year
+    current_episode["runtime"] = item_details.runtime // note this is optional
 
     next_episode = {}
     next_episode["episodeid"] = next_item_details.id
@@ -57,6 +58,7 @@ For example (**all** keys are mandatory even if the values are empty)`
     next_episode["episode"] = next_item_details.episode_number
     next_episode["rating"] = next_item_details.critic_rating
     next_episode["firstaired"] = next_item_details.year
+    next_episode["runtime"] = next_item_details.runtime // note this is optional
     
     play_info = {}
     play_info["item_id"] = next_item_details.id
