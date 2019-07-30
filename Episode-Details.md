@@ -17,4 +17,5 @@ When sending information about the `current_episode` and `next_episode` to play 
     current_item["season"] = episode season number
     current_item["episode"] = episode episode number
     current_item["rating"] = episode rating
-    current_item["firstaired"] = episode aired date`
+    current_item["firstaired"] = episode aired date
+    current_item["runtime"] = runtime in seconds of the episode`
