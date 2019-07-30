@@ -1,6 +1,6 @@
 When sending information about the `current_episode` and `next_episode` to play the following structure must be provided
 
-`   current_item = {}
+``   current_item = {}
     current_item["episodeid"] = episode id
     current_item["tvshowid"] = tv show id
     current_item["title"] = episode title
@@ -18,4 +18,4 @@ When sending information about the `current_episode` and `next_episode` to play 
     current_item["episode"] = episode episode number
     current_item["rating"] = episode rating
     current_item["firstaired"] = episode aired date
-    current_item["runtime"] = runtime in seconds of the episode`
+    current_item["runtime"] = runtime in seconds of the episode``
