@@ -10,7 +10,7 @@ Simply copy the versions you want to adjust to your skin folder and adjust it ho
 To assist with skinning there is a **developer mode** setting in the settings which will show the selected window (up next/upnextsimple/stillwatching/stillwatchingsimple) immediately upon playback of any media using dummy data (Game of Thrones) and will simply close when any of the buttons are pressed.
 
 ###### Developer Mode Settings
-![](https://github.com/im85288/service.upnext/blob/master/resources/upnext-developer.jpg)
+![](https://github.com/im85288/service.upnext/blob/master/resources/media/upnext-developer.jpg)
 
 The simple versions are shown when the corresponding setting is selected by the user in the addon settings
 
