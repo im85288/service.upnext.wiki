@@ -7,10 +7,10 @@
 
 **Developer Documentation**
 - [[Addon Integration]]
-  - [[Addon Identifier]]
   - [[Data to Send]]
-  - [[Episode Details]]
-  - [[Play Info]]
+    - [[Addon Identifier]]
+    - [[Episode Details]]
+    - [[Play Info]]
   - [[Responding to Play]]
 - [[Skinners]]
 - [[Testing]]
