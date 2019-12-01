@@ -12,7 +12,7 @@
   - [[Episode Details]]
   - [[Play Info]]
   - [[Responding to Play]]
-- [[Skin Integration]]
+- [[Skinners]]
 - [[Testing]]
 
 **Development**
