@@ -3,16 +3,16 @@
 - [[Report a Bug]]
 - [[Troubleshooting]]
 - [[Video Addons with Integration]]
+- [[Skins with Integration]]
 
 **Developer Documentation**
-- [[Addon Identifier]]
 - [[Addon Integration]]
-- [[Data to Send]]
-- [[Episode Details]]
-- [[Play Info]]
-- [[Responding to Play]]
-- [[Skinners]]
-- [[Skins with Integration]]
+  - [[Addon Identifier]]
+  - [[Data to Send]]
+  - [[Episode Details]]
+  - [[Play Info]]
+  - [[Responding to Play]]
+- [[Skin Integration]]
 - [[Testing]]
 
 **Development**
