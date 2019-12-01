@@ -28,19 +28,3 @@ In essence what this means is a window is shown to the user when a subsequent ep
 * The notification time can be adjusted (default 30 seconds before the end)
 * The default action (ie Play/Do not Play) when nothing is pressed can also be configured
 * The number of episodes played in a row with no intervention to bring up the still watching window can be adjusted.
-
-##### Developer
-* [Addon Integration ](https://github.com/im85288/service.upnext/wiki/Addon-Integration)
-    * [Data to Send](https://github.com/im85288/service.upnext/wiki/Data-to-Send)
-        * [Play Info](https://github.com/im85288/service.upnext/wiki/Play-Info)
-        * [Episode Details](https://github.com/im85288/service.upnext/wiki/Episode-Details)
-        * [Addon Identifier](https://github.com/im85288/service.upnext/wiki/Addon-Identifier)
-    * [Responding to Play](https://github.com/im85288/service.upnext/wiki/Responding-to-Play)
-* [Skinners](https://github.com/im85288/service.upnext/wiki/Skinners)
-
-##### Information
-* [Video Addons with Integration](https://github.com/im85288/service.upnext/wiki/Video-Addons-with-Integration)
-* [Skins with Integration](https://github.com/im85288/service.upnext/wiki/Skins-with-Integration)
-
-##### Bugs
-* [Report a Bug](https://github.com/im85288/service.upnext/wiki/Report-a-Bug)
