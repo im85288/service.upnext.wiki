@@ -1,1 +1,1 @@
-**Up Next**
+*Feel free to add to or improve this Wiki space. Questions can be asked by [opening an issue](https://github.com/im85288/service.upnext/issues/new).*
