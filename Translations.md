@@ -5,34 +5,34 @@ The existing translations are available from: https://github.com/im85288/service
 ## Translators
 We currently have the following translators, so if you propose changes, please add the below GitHub handles in your PR.
 
-|Language   |ISO code|Translators
-|-----------|--------|------------
-|Czech      |cs_cz   |*Emby, PlexKodi*
-|Danish     |da_dk   |*PlexKodi*
+|Language   |ISO code|Translators|Source
+|-----------|--------|-----------|------
+|Czech      |cs_cz   ||*Emby, PlexKodi*
+|Danish     |da_dk   ||*PlexKodi*
 |German     |de_de   |@semool, @beatmasterRS, @tweimer
-|**English**|en_gb   |*(default language)*
-|Spanish    |es_es   |*Emby, Netflix, PlexKodi*
-|Finish     |fi_fi   |*Netflix*
+|**English**|en_gb   ||*(default language)*
+|Spanish    |es_es   ||*Emby, Netflix, PlexKodi*
+|Finish     |fi_fi   ||*Netflix*
 |French     |fr_fr   |@zecakeh
-|Hebrew     |he_il   |*Netflix*
+|Hebrew     |he_il   ||*Netflix*
 |Croatian   |hr_hr   |@arvvoid
 |Hungarian  |hu_hu   |@frodo19
 |Italian    |it_it   |@EffeF
 |Japanese   |ja_jp   |@Thunderbird2086 
 |Korean     |ko_kr   |@Thunderbird2086 
-|Lithuanian |lt_lt   |*PlexKodi*
-|Latvian    |lv_lv   |*PlexKodi*
+|Lithuanian |lt_lt   ||*PlexKodi*
+|Latvian    |lv_lv   ||*PlexKodi*
 |Dutch      |nl_nl   |@dagwieers
-|Norwegian  |no_no   |*PlexKodi*
+|Norwegian  |no_no   ||*PlexKodi*
 |Polish     |pl_pl   |@notoco
-|Brazilian  |pt_br   |*Netflix, PlexKodi*
-|Portuguese |pt_pt   |*Netflix, PlexKodi*
-|Russian    |ru_ru   |*PlexKodi*
-|Slovak     |sk_sk   |*Emby, Netflix*
-|Swedish    |sv_se   |*Netflix, PlexKodi*
-|Ukranian   |uk_ua   |*PlexKodi*
-|Chinese    |zh_cn   |*Emby, PlexKodi*
-|Taiwanese  |zh_tw   |*PlexKodi*
+|Brazilian  |pt_br   ||*Netflix, PlexKodi*
+|Portuguese |pt_pt   ||*Netflix, PlexKodi*
+|Russian    |ru_ru   ||*PlexKodi*
+|Slovak     |sk_sk   ||*Emby, Netflix*
+|Swedish    |sv_se   ||*Netflix, PlexKodi*
+|Ukranian   |uk_ua   ||*PlexKodi*
+|Chinese    |zh_cn   ||*Emby, PlexKodi*
+|Taiwanese  |zh_tw   ||*PlexKodi*
 
 ## Related projects
 These projects have translations and translators we could reach out to:
