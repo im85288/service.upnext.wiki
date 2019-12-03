@@ -7,16 +7,23 @@ We currently have the following translators, so if you propose changes, please a
 
 |Language   |ISO code|Translators
 |-----------|--------|------------
-|Croatian   |hr_hr   |@arvvoid
-|Dutch      |nl_nl   |@dagwieers
-|**English**|en_gb   |
-|French     |fr_fr   |@zecakeh
 |German     |de_de   |@semool, @beatmasterRS, @tweimer
+|**English**|en_gb   |*(default language)*
+|Spanish    |es_es   |
+|Finish     |fi_fi   |
+|French     |fr_fr   |@zecakeh
+|Hebrew     |he_il   |
+|Croatian   |hr_hr   |@arvvoid
 |Hungarian  |hu_hu   |@frodo19
 |Italian    |it_it   |@EffeF
-|Japanese   |jp_jp   |@Thunderbird2086 
-|Korean     |ko_ko   |@Thunderbird2086 
+|Japanese   |ja_jp   |@Thunderbird2086 
+|Korean     |ko_kr   |@Thunderbird2086 
+|Dutch      |nl_nl   |@dagwieers
 |Polish     |pl_pl   |@notoco
+|Brazilian  |pt_br   |
+|Portugese  |pt_pt   |
+|Slovak     |sk_sk   |
+|Swedish    |sv_sv   |
 
 ## More information
 - [List of language ISO codes](http://www.lingoes.net/en/translator/langcode.htm)
