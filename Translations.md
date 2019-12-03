@@ -37,7 +37,7 @@ We currently have the following translators, so if you propose changes, please a
 ## Related projects
 These projects have translations and translators we could reach out to:
 - **Emby**: [translations](https://github.com/MediaBrowser/plugin.video.emby/tree/master/resources/language)
-- **inputstream.adaptive: [translations](https://github.com/peak3d/inputstream.adaptive/tree/master/plugin/resources/language)
+- **inputstream.adaptive**: [translations](https://github.com/peak3d/inputstream.adaptive/tree/master/plugin/resources/language)
 - **InputStream Helper**: [translations](https://github.com/emilsvennesson/script.module.inputstreamhelper/tree/master/resources/language)
 - **Netflix**: [translations](https://github.com/CastagnaIT/plugin.video.netflix/tree/master/resources/language)
 
