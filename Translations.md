@@ -10,8 +10,9 @@ We currently have the following translators, so if you propose changes, please a
 |Czech      |cs_cz   ||*Emby, PlexKodi*
 |Danish     |da_dk   ||*PlexKodi*
 |German     |de_de   |@semool, @beatmasterRS, @tweimer
+|Greek      |el_gr   ||*ISH*
 |**English**|en_gb   |*(default language)*
-|Spanish    |es_es   ||*Emby, Netflix, PlexKodi*
+|Spanish    |es_es   ||*Emby, IA, Netflix, PlexKodi*
 |Finish     |fi_fi   ||*Netflix*
 |French     |fr_fr   |@zecakeh
 |Hebrew     |he_il   ||*Netflix*
@@ -27,9 +28,9 @@ We currently have the following translators, so if you propose changes, please a
 |Polish     |pl_pl   |@notoco
 |Brazilian  |pt_br   ||*Netflix, PlexKodi*
 |Portuguese |pt_pt   ||*Netflix, PlexKodi*
-|Russian    |ru_ru   ||*PlexKodi*
+|Russian    |ru_ru   ||*IA, ISH, PlexKodi*
 |Slovak     |sk_sk   ||*Emby, Netflix*
-|Swedish    |sv_se   ||*Netflix, PlexKodi*
+|Swedish    |sv_se   ||*Emby, IA, ISH, Netflix, PlexKodi*
 |Ukranian   |uk_ua   ||*PlexKodi*
 |Chinese    |zh_cn   ||*Emby, PlexKodi*
 |Taiwanese  |zh_tw   ||*PlexKodi*
@@ -37,9 +38,10 @@ We currently have the following translators, so if you propose changes, please a
 ## Related projects
 These projects have translations and translators we could reach out to:
 - **Emby**: [translations](https://github.com/MediaBrowser/plugin.video.emby/tree/master/resources/language)
-- **inputstream.adaptive**: [translations](https://github.com/peak3d/inputstream.adaptive/tree/master/plugin/resources/language)
+- **inputstream.adaptive**: [translations](https://github.com/peak3d/inputstream.adaptive/tree/master/inputstream.adaptive/resources/language)
 - **InputStream Helper**: [translations](https://github.com/emilsvennesson/script.module.inputstreamhelper/tree/master/resources/language)
 - **Netflix**: [translations](https://github.com/CastagnaIT/plugin.video.netflix/tree/master/resources/language)
+- **PlexKodiConnect**: [translations](https://github.com/croneter/PlexKodiConnect/tree/master/resources/language)
 
 ## More information
 - [List of language ISO codes](http://www.lingoes.net/en/translator/langcode.htm)
