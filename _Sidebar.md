@@ -2,12 +2,12 @@
 - [[Installing]]
 - [[Report a Bug]]
 - [[Troubleshooting]]
-- [[Video Addons with Integration]]
-- [[Skins with Integration]]
+- [[Video addons with integration]]
+- [[Skins with integration]]
 
 **Developer Documentation**
-- [[Addon Integration]]
-  - [[Data to Send]]
+- [[Addon integration]]
+  - [[Data to send]]
     - [[Episode details]]
     - [[Addon identifier]]
     - [[Play info]]
