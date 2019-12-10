@@ -8,7 +8,7 @@ Other video addons that provide playback of episodes can take control of the up 
         - information about the next episode (`next_episode`)
         - a callback to start playing the next episode (`play_info`)
 
-2. During playback, [[wait for a notification|Responding to play]] to start playing the next episode.
+2. During playback, [[wait for a notification|Responding to play]] from UpNext to start playing the next episode.
 
 That completes the integration!
 
