@@ -8,10 +8,11 @@
 **Developer Documentation**
 - [[Addon Integration]]
   - [[Data to Send]]
-    - [[Episode Details]]
-    - [[Addon Identifier]]
-    - [[Play Info]]
-  - [[Responding to Play]]
+    - [[Episode details]]
+    - [[Addon identifier]]
+    - [[Play info]]
+  - [[Responding to play]]
+  - [[Example source code]]
 - [[Skinners]]
 - [[Testing]]
 
