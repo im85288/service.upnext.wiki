@@ -4,6 +4,7 @@ Other video addons that provide playback of episodes can take control of the up 
     - as sender `plugin.video.addon.SIGNAL` (where `plugin.video.addon` is the ID of your add-on)
     - as message use `upnext_data`
     - as data use a base64-encoded dictionary that includes:
+        - information about the current episode (`current_episode`)
         - information about the next episode (`next_episode`)
         - a callback to start playing the next episode (`play_info`)
 
