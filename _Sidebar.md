@@ -2,6 +2,8 @@
 - [[Installing]]
 - [[Report a Bug]]
 - [[Troubleshooting]]
+
+**Related add-ons**
 - [[Video addons with integration]]
 - [[Skins with integration]]
 
