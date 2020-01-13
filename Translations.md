@@ -26,7 +26,7 @@ We currently have the following translators, so if you propose changes, please a
 |Dutch      |nl_nl   |@dagwieers
 |Norwegian  |no_no   ||*PlexKodi*
 |Polish     |pl_pl   |@notoco
-|Brazilian  |pt_br   ||*Netflix, PlexKodi*
+|Brazilian  |pt_br   |@MediaBrasil
 |Portuguese |pt_pt   ||*Netflix, PlexKodi*
 |Russian    |ru_ru   ||*IA, ISH, PlexKodi*
 |Slovak     |sk_sk   ||*Emby, Netflix*
