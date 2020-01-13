@@ -2,10 +2,7 @@
 - [[Installing]]
 - [[Report a Bug]]
 - [[Troubleshooting]]
-
-**Consumers**
-- [[Video addons with integration]]
-- [[Skins with integration]]
+- [[Consuming add-ons|Consumers]]
 
 **Developer Documentation**
 - [[Addon integration]]
