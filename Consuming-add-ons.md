@@ -1,4 +1,4 @@
-The following addons have integrated with the up next addon (If you do not see your favourite here, contact your addon developer and point them at the [Addon Integration](https://github.com/im85288/service.upnext/wiki/Addon-Integration) section)
+The following addons have integrated with the up next add-on (If you do not see your favourite here, contact your addon developer and point them at the [[Add-on Integration|Addon Integration]] section)
 
 * [Composite for Plex](https://github.com/anxdpanic/plugin.video.composite_for_plex)
 * [DPlayNordic](https://github.com/Dis90/plugin.video.dplaynordic)
