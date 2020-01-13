@@ -3,7 +3,7 @@
 - [[Report a Bug]]
 - [[Troubleshooting]]
 
-**Related add-ons**
+**Consumers**
 - [[Video addons with integration]]
 - [[Skins with integration]]
 
