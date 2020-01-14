@@ -18,7 +18,7 @@ We currently have the following translators, so if you propose changes, please a
 |Hebrew     |he_il   ||*Netflix*
 |Croatian   |hr_hr   |@arvvoid
 |Hungarian  |hu_hu   |@frodo19
-|Italian    |it_it   |@EffeF
+|Italian    |it_it   |@EffeF @pinoelefante
 |Japanese   |ja_jp   |@Thunderbird2086 
 |Korean     |ko_kr   |@Thunderbird2086 
 |Lithuanian |lt_lt   ||*PlexKodi*
