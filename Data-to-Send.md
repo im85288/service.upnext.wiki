@@ -4,7 +4,7 @@ The json object must contain three items, one called `current_episode` the other
 
 Below we would send `next_info` to the up next addon using Addon Signals.
 
-The [[play-info|Play Info]] key is what will be sent back to your addon and can contain any json
+The [[play_info|Play Info]] key is what will be sent back to your addon and can contain any json
 
 To do so simply call this line (best done onPlaybackStarted):
 
