@@ -10,7 +10,7 @@ We currently have the following translators, so if you propose changes, please a
 |Czech      |cs_cz   ||*Emby, PlexKodi*
 |Danish     |da_dk   ||*PlexKodi*
 |German     |de_de   |@semool, @beatmasterRS, @tweimer
-|Greek      |el_gr   ||*ISH*
+|Greek      |el_gr   |@Twilight0
 |**English**|en_gb   |*(default language)*
 |Spanish    |es_es   ||*Emby, IA, Netflix, PlexKodi*
 |Finish     |fi_fi   ||*Netflix*
