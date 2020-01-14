@@ -7,12 +7,12 @@ We currently have the following translators, so if you propose changes, please a
 
 |Language   |ISO code|Translators|Source
 |-----------|--------|-----------|------
-|Czech      |cs_cz   ||*Emby, PlexKodi*
+|Czech      |cs_cz   |@svetlemodry
 |Danish     |da_dk   ||*PlexKodi*
 |German     |de_de   |@semool, @beatmasterRS, @tweimer
 |Greek      |el_gr   |@Twilight0
 |**English**|en_gb   |*(default language)*
-|Spanish    |es_es   ||*Emby, IA, Netflix, PlexKodi*
+|Spanish    |es_es   |@sagatxxx
 |Finish     |fi_fi   ||*Netflix*
 |French     |fr_fr   |@zecakeh
 |Hebrew     |he_il   ||*Netflix*
