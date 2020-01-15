@@ -13,7 +13,7 @@ We currently have the following translators, so if you propose changes, please a
 |Greek      |el_gr   |@Twilight0
 |**English**|en_gb   |*(default language)*
 |Spanish    |es_es   |@sagatxxx
-|Finish     |fi_fi   ||*Netflix*
+|Finnish    |fi_fi   ||*Netflix*
 |French     |fr_fr   |@zecakeh
 |Hebrew     |he_il   ||*Netflix*
 |Croatian   |hr_hr   |@arvvoid
@@ -31,9 +31,6 @@ We currently have the following translators, so if you propose changes, please a
 |Russian    |ru_ru   |@vlmaksime
 |Slovak     |sk_sk   ||*Emby, Netflix*
 |Swedish    |sv_se   ||*Emby, IA, ISH, Netflix, PlexKodi*
-|Ukranian   |uk_ua   ||*PlexKodi*
-|Chinese    |zh_cn   ||*Emby, PlexKodi*
-|Taiwanese  |zh_tw   ||*PlexKodi*
 
 ## Related projects
 These projects have translations and translators we could reach out to:
