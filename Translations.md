@@ -5,28 +5,28 @@ The existing translations are available from: https://github.com/im85288/service
 ## Translators
 We currently have the following translators, so if you propose changes, please add the below GitHub handles in your PR.
 
-|Language   |ISO code|Translators|Source
-|-----------|--------|-----------|------
+|Language   |ISO code|Translators
+|-----------|--------|-----------------
 |Czech      |cs_cz   |@svetlemodry
-|Danish     |da_dk   ||*PlexKodi*
+|Danish     |da_dk   |
 |German     |de_de   |@semool, @beatmasterRS, @tweimer
 |Greek      |el_gr   |@Twilight0
 |**English**|en_gb   |*(default language)*
 |Spanish    |es_es   |@sagatxxx
-|Finnish    |fi_fi   ||*Netflix*
+|Finnish    |fi_fi   |
 |French     |fr_fr   |@zecakeh
-|Hebrew     |he_il   ||*Netflix*
+|Hebrew     |he_il   |
 |Croatian   |hr_hr   |@arvvoid
 |Hungarian  |hu_hu   |@frodo19
 |Italian    |it_it   |@EffeF @pinoelefante
 |Japanese   |ja_jp   |@Thunderbird2086 
 |Korean     |ko_kr   |@Thunderbird2086 
-|Lithuanian |lt_lt   ||*PlexKodi*
-|Latvian    |lv_lv   ||*PlexKodi*
+|Lithuanian |lt_lt   |
+|Latvian    |lv_lv   |
 |Dutch      |nl_nl   |@dagwieers
 |Polish     |pl_pl   |@notoco
 |Brazilian  |pt_br   |@MediaBrasilTv
-|Portuguese |pt_pt   ||*Netflix*
+|Portuguese |pt_pt   |
 |Russian    |ru_ru   |@vlmaksime
 |Slovak     |sk_sk   |@matejmosko
 |Swedish    |sv_se   |@Sopor
