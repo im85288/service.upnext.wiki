@@ -28,7 +28,7 @@ We currently have the following translators, so if you propose changes, please a
 |Polish     |pl_pl   |@notoco
 |Brazilian  |pt_br   |@MediaBrasilTv
 |Portuguese |pt_pt   ||*Netflix, PlexKodi*
-|Russian    |ru_ru   ||*IA, ISH, PlexKodi*
+|Russian    |ru_ru   |@vlmaksime
 |Slovak     |sk_sk   ||*Emby, Netflix*
 |Swedish    |sv_se   ||*Emby, IA, ISH, Netflix, PlexKodi*
 |Ukranian   |uk_ua   ||*PlexKodi*
