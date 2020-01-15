@@ -24,7 +24,6 @@ We currently have the following translators, so if you propose changes, please a
 |Lithuanian |lt_lt   ||*PlexKodi*
 |Latvian    |lv_lv   ||*PlexKodi*
 |Dutch      |nl_nl   |@dagwieers
-|Norwegian  |no_no   ||*PlexKodi*
 |Polish     |pl_pl   |@notoco
 |Brazilian  |pt_br   |@MediaBrasilTv
 |Portuguese |pt_pt   ||*Netflix, PlexKodi*
