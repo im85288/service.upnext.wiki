@@ -38,6 +38,7 @@ These projects have translations and translators we could reach out to:
 - **InputStream Helper**: [translations](https://github.com/emilsvennesson/script.module.inputstreamhelper/tree/master/resources/language)
 - **Netflix**: [translations](https://github.com/CastagnaIT/plugin.video.netflix/tree/master/resources/language)
 - **PlexKodiConnect**: [translations](https://github.com/croneter/PlexKodiConnect/tree/master/resources/language)
+- **UpNext**: [translations](https://github.com/im85288/service.upnext/tree/master/resources/language)
 
 ## More information
 - [List of language ISO codes](http://www.lingoes.net/en/translator/langcode.htm)
