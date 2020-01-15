@@ -28,8 +28,8 @@ We currently have the following translators, so if you propose changes, please a
 |Brazilian  |pt_br   |@MediaBrasilTv
 |Portuguese |pt_pt   ||*Netflix*
 |Russian    |ru_ru   |@vlmaksime
-|Slovak     |sk_sk   ||*Netflix*
-|Swedish    |sv_se   ||*IA, ISH, Netflix*
+|Slovak     |sk_sk   |@matejmosko
+|Swedish    |sv_se   |@Sopor
 
 ## Related projects
 These projects have translations and translators we could reach out to:
