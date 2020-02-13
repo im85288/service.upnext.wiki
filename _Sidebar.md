@@ -1,8 +1,8 @@
 **User Documentation**
 - [[Installing]]
 - [[Report a Bug]]
+- [[Stakeholders]]
 - [[Troubleshooting]]
-- [[Consuming add-ons|Consumers]]
 
 **Developer Documentation**
 - [[Addon integration]]
