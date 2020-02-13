@@ -1,4 +1,4 @@
-Other video addons that provide playback of episodes can take control of the up next episode by adhering to a few easy steps.
+Other video addons that provide playback of episodes can take control of the up next episode by adhering to one or two easy steps.
 
 1. On playback, [[send a notification|Data to send]]:
     - as sender `plugin.video.addon.SIGNAL` (where `plugin.video.addon` is the ID of your add-on)
@@ -6,9 +6,12 @@ Other video addons that provide playback of episodes can take control of the up 
     - as data use a base64-encoded dictionary that includes:
         - information about the current episode (`current_episode`)
         - information about the next episode (`next_episode`)
-        - a callback to start playing the next episode (`play_info`)
+        - a callback to start playing the next episode
+          - either a dictionary (`play_info`) we send back as-is to the calling add-on
+          - or a plugin URL (`play_url`) we call for starting playback immediately
 
 2. During playback, [[wait for a notification|Responding to play]] from UpNext to start playing the next episode.
+   *(Only needed in case of `play_info` callback, not when using `play_url` callback)*
 
 That completes the integration!
 
