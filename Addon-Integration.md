@@ -17,4 +17,4 @@ That completes the integration!
 
 > NOTE: The use of **Addon Signals** for communication is optional, for developers who prefer to implement this themselves look at the [[example source code]].
 
-Let us know when your add-on supports UpNext so we can add it to [[our list|Consumers]].
+Let us know when your add-on supports UpNext so we can add it to [[our list|Stakeholders]].
