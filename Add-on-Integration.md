@@ -185,7 +185,7 @@ The ```source_id``` property that is sent with the send message to AddonSignals 
 A simple example would be: ```"plugin.video.random"```
 
 
-# Responding to play (when using `play_info`)
+# Responding to play
 *This only applies to an implementation using `play_info`, not when using `play_url`.
 
 At some point the up next addon will send a message instructing your addon to react to the [[play-info]] data that was supplied in the [required data](#data-to-send).
