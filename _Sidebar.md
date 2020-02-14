@@ -5,13 +5,8 @@
 - [[Troubleshooting]]
 
 **Developer Documentation**
-- [[Addon integration]]
-  - [[Data to send]]
-    - [[Episode details]]
-    - [[Addon identifier]]
-    - [[Play info]]
-  - [[Responding to play]]
-  - [[Example source code]]
+- [[Add-on integration]]
+- [[Example source code]]
 - [[Skinners]]
 - [[Testing]]
 
