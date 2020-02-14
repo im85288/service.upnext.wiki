@@ -41,7 +41,7 @@ To do so simply call this line (best done `onPlaybackStarted`):
 AddonSignals.sendSignal('upnext_data', next_info, source_id='plugin.video.foobar')
 ```
 
-Your add-on will then need to wait for this signal, and use the returned information to play the next episode.
+Your add-on will then need to support [a callback mechanism](#responding-to-play) to start playing the next episode.
 
 ## `source_id`
 The ```source_id``` property that is sent with the send message to AddonSignals should be a unique id (for example the add-on id) that will subsequently be used to [respond](#responding-to-play) to calls to play the next episode.
@@ -103,7 +103,7 @@ next_info = dict(
 )
 ```
 
-> NOTE: **All** keys are mandatory even if the values are empty!
+> NOTE: **All** episode keys are mandatory even if the values are empty!
 
 ### Episode details
 When sending information about the `current_episode` and `next_episode` to play the following structure must be provided
