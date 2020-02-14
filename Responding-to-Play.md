@@ -8,14 +8,20 @@ So with the example we used earlier we would end up with **plugin.video.random_p
 
 Your addon should register a listener to this event by doing something along the lines of:
 
-```AddonSignals.registerSlot('upnextprovider', 'plugin.video.random_play_action', self.play_action)```
+```python
+AddonSignals.registerSlot('upnextprovider', 'plugin.video.random_play_action', self.play_action)
+```
 
 Where the **first** parameter must be _upnextprovider_ and the **second** parameter must be the string identified above
 
 Your `play_action` method will have the [[data|Play-Info]] sent from the up next addon and be called when it's time to play the episode, eg.
 
-```def play_action(self, data):```
+```python
+def play_action(self, data):
+```
 
 Once the data is received playback of the next episode can proceed normally by getting the item_id, for example:
 
-```play_id = data["item_id"]```
+```python
+play_id = data['item_id']
+```
