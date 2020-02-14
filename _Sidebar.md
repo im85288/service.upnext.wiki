@@ -5,7 +5,7 @@
 - [[Troubleshooting]]
 
 **Developer Documentation**
-- [[Add-on integration]]
+- [[Add-on integration|Integration]]
 - [[Example source code]]
 - [[Skinners]]
 - [[Testing]]
