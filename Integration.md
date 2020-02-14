@@ -34,17 +34,29 @@ The JSON object must contain three items:
 And optionally one more item:
 - `notification_time` or `notification_offset` *- influences the exact timing when to start the popup*
 
+## Sending data to Up Next
+We recommend using standard Kodi calls for sending the JSONRPC signal. See [[example source code]] for the required python code. The final call would then be:
+
+```python
+from kodiutils import notify
+notify(sender='plugin.video.foobar.SIGNAL', message='upnext_data', data=next_info)
+```
+
+If you do prefer to use **Addon Signals**, you would do something like:
 Below we would send `next_info` to the **Up Next** add-on, either using an internal implementation or using Addon Signals.
 To do so simply call this line (best done `onPlaybackStarted`):
 
 ```python
+import AddonSignals
 AddonSignals.sendSignal('upnext_data', next_info, source_id='plugin.video.foobar')
 ```
 
+> NOTE: Sending this JSONRPC signal is best done from `onPlaybackStarted`.
+
 Your add-on will then need to support [a callback mechanism](#responding-to-play) to start playing the next episode.
 
-## `source_id`
-The ```source_id``` property that is sent with the send message to AddonSignals should be a unique id (for example the add-on id) that will subsequently be used to [respond](#responding-to-play) to calls to play the next episode.
+## Sender
+The `sender` property (or `source_id`) that is sent with the signal message should be a unique id (for example the add-on id) that will subsequently be used to [respond](#responding-to-play) to calls to play the next episode.
 
 ## `next_info`
 Here is an example implementation for the `next_info` data structure:
