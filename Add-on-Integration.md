@@ -8,12 +8,12 @@ Other video add-ons that provide playback of episodes can take control of the **
         - information about the current episode (`current_episode`)
         - information about the next episode (`next_episode`)
         - a callback to start playing the next episode
-          - either a dictionary (`play_info`) we send back as-is to the calling add-on
-          - or a plugin URL (`play_url`) we call for starting playback immediately
-        - optionally a `notification_time` or `notification_offset`
+          - either a plugin URL (`play_url`) to call for immediate playback *(preferred)*
+          - or a dictionary (`play_info`) we send back verbatim to the calling add-on
+        - optionally, a `notification_time` or `notification_offset`
 
-2. During playback, **wait for a notification** from Up Next to start playing the next episode.
-   *(Only needed in case of `play_info` callback, not when using `play_url` callback)*
+2. *(Only when using `play_info`)*
+    During playback, **wait for a notification** from Up Next to start playing the next episode.
 
 That completes the integration!
 
@@ -84,9 +84,7 @@ Up Next will call this URL when the next episode is to be started.
 
 ### `play_info`
 The `play_info` key is what will be sent back to your add-on and can contain any JSON.
-
-## Play info
-The `play_info` key should contain information that allows your addon to playback the next episode
+It should contain information that allows your addon to playback the next episode
 
 That may be as simple as:
 
@@ -109,7 +107,7 @@ play_info = dict(
 The choice is yours, the `play_info` data is what gets [returned](#responding-to-play) to your add-on when playback is requested.
 
 
-### `notification_time` vs `notification_offset` *(optional)*
+## `notification_time` vs `notification_offset` *(optional)*
 Some addons may know exactly when the notification should be shown (eg. they are aware of when the credits start)
 This notification time (in seconds before the end) can be sent across with the data.
 
@@ -187,7 +185,7 @@ The ```source_id``` property that is sent with the send message to AddonSignals 
 A simple example would be: ```"plugin.video.random"```
 
 
-## Responding to play (when using `play_info`)
+# Responding to play (when using `play_info`)
 *This only applies to an implementation using `play_info`, not when using `play_url`.
 
 At some point the up next addon will send a message instructing your addon to react to the [[play-info]] data that was supplied in the [required data](#data-to-send).
