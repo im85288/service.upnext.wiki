@@ -35,17 +35,14 @@ And optionally one more item:
 - `notification_time` or `notification_offset` *- influences the exact timing when to start the popup*
 
 ## Sending data to Up Next
-We recommend using standard Kodi calls for sending the JSONRPC signal. See [[example source code]] for the required python code. The final call would then be:
-
+We recommend using standard Kodi calls for sending the JSONRPC signal. See [[example source code]] for the required python code. 
+For sending the JSONRPC signal, you would do this:
 ```python
 from kodiutils import notify
 notify(sender='plugin.video.foobar.SIGNAL', message='upnext_data', data=next_info)
 ```
 
 If you do prefer to use **Addon Signals**, you would do something like:
-Below we would send `next_info` to the **Up Next** add-on, either using an internal implementation or using Addon Signals.
-To do so simply call this line (best done `onPlaybackStarted`):
-
 ```python
 import AddonSignals
 AddonSignals.sendSignal('upnext_data', next_info, source_id='plugin.video.foobar')
