@@ -3,9 +3,11 @@ The following example code can help implement **Up Next** integration without re
 
 Typically to send the message to the **Up Next** add-on, you would do:
 ```python
-from kodiutils import notify
-
-notify(sender='plugin.video.foobar.SIGNAL', message='upnext_data', data=next_info)
+from base64 import b64encode
+from json import dumps
+from kodiutils import notify, to_unicode
+data = [to_unicode(b64encode(dumps(next_info).encode()))]
+notify(sender='plugin.video.foobar.SIGNAL', message='upnext_data', data=data)
 ```
 
 #### kodiutils.py
@@ -48,4 +50,10 @@ def jsonrpc(*args, **kwargs):
     if kwargs.get('jsonrpc') is None:
         kwargs.update(jsonrpc='2.0')
     return loads(xbmc.executeJSONRPC(dumps(kwargs)))
+
+def to_unicode(text, encoding='utf-8', errors='strict'):
+    """Force text to unicode"""
+    if isinstance(text, bytes):
+        return text.decode(encoding, errors=errors)
+    return text
 ```
