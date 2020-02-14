@@ -3,16 +3,20 @@ The following example code can help implement **Up Next** integration without re
 
 Typically to send the message to the **Up Next** add-on, you would do:
 ```python
-from base64 import b64encode
-from json import dumps
-from kodiutils import notify, to_unicode
-data = [to_unicode(b64encode(dumps(next_info).encode()))]
-notify(sender='plugin.video.foobar.SIGNAL', message='upnext_data', data=data)
+upnext_signal(sender='plugin.video.foobar', data=next_info)
 ```
 
 #### kodiutils.py
 ```python
 import xbmc
+
+def upnext_signal(sender, next_info):
+    """Send a signal to Kodi using JSON RPC"""
+    from base64 import b64encode
+    from json import dumps
+    from kodiutils import notify, to_unicode
+    data = [to_unicode(b64encode(dumps(next_info).encode()))]
+    notify(sender=sender + '.SIGNAL', message='upnext_data', data=data)
 
 def notify(sender, message, data):
     """Send a notification to Kodi using JSON RPC"""
