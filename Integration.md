@@ -17,7 +17,7 @@ Other video add-ons that provide playback of episodes can take control of the **
 
 That completes the integration!
 
-> NOTE: The use of **Addon Signals** for communication is optional, for developers who prefer to implement this themselves look at the [[example source code]].
+> NOTE: The use of **AddonSignals** for communication is optional, for developers who prefer to implement this themselves look at the [[example source code]].
 
 Let us know when your add-on supports **Up Next** so we can add it to [[our list|Stakeholders]].
 
@@ -38,13 +38,12 @@ And optionally one more item:
 We recommend using standard Kodi calls for sending the JSONRPC signal. See [[example source code]] for the required python code. 
 For sending the JSONRPC signal, you would do this:
 ```python
-from kodiutils import notify
-notify(sender='plugin.video.foobar.SIGNAL', message='upnext_data', data=next_info)
+data = [to_unicode(b64encode(dumps(next_info).encode()))]
+notify(sender='plugin.video.foobar.SIGNAL', message='upnext_data', data=data)
 ```
 
-If you do prefer to use **Addon Signals**, you would do something like:
+If you do prefer to use **AddonSignals**, you would do something like:
 ```python
-import AddonSignals
 AddonSignals.sendSignal('upnext_data', next_info, source_id='plugin.video.foobar')
 ```
 
