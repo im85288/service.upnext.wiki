@@ -1,5 +1,5 @@
 # Sending a JSONRPC signal to the Up Next add-on
-The following example code can help implement **Up Next** integration without requiring **Addon Signals**.
+The following example code can help implement **Up Next** integration without requiring **AddonSignals**.
 
 Typically to send the message to the **Up Next** add-on, you would do:
 ```python
