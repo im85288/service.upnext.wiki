@@ -2,7 +2,7 @@
 Other video add-ons that provide playback of episodes can take control of the **Up Next** add-on by adhering to just one or two easy steps.
 
 1. On playback, send a notification:
-    - as sender `plugin.video.addon.SIGNAL` (where `plugin.video.addon` is the ID of your add-on)
+    - as sender `plugin.video.foobar.SIGNAL` (where `plugin.video.foobar` is the ID of your add-on)
     - as message use `upnext_data`
     - as data use a base64-encoded dictionary that includes:
         - information about the current episode (`current_episode`)
