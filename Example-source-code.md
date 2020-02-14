@@ -22,7 +22,7 @@ def notify(sender, message, data):
         data=data,
     ))
     if result.get('result') != 'OK':
-        xbmc.log('Failed to send notification: {error}', error=result.get('error').get('message'), 4)
+        xbmc.log('Failed to send notification: ' + result.get('error').get('message'), 4)
         return False
     return True
 
