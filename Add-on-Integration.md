@@ -43,85 +43,13 @@ AddonSignals.sendSignal('upnext_data', next_info, source_id='plugin.video.random
 
 Your add-on will then need to wait for this signal, and use the returned information to play the next episode.
 
-The [source_id](#add-on-identifier) key is what will be used to register via Addon Signals to [respond](#responding-to-play) to play the next episode.
+## `source_id`
+The ```source_id``` property that is sent with the send message to AddonSignals should be a unique id (for example the addon-id) that will subsequently be used to [respond](#responding-to-play) to calls to play the next episode.
 
+A simple example would be: `plugin.video.foobar`
 
-## Episode details
-When sending information about the `current_episode` and `next_episode` to play the following structure must be provided
-
-```python
-current_item = dict(
-    episodeid='12345',  # Unique episode id
-    tvshowid='67890',   # Unique TV show id
-    title='Lorem ipsum dolor sit amet',  # Episode title
-    art={
-        'thumb': 'https://link.to/episode/thumb',  # Episode thumb
-        'tvshow.clearart': 'https://link.to/tvshow/clearart',  # TV show clearart
-        'tvshow.clearlogo': 'https://link.to/tvshow/clearlogo',  # TV show clearlogo
-        'tvshow.fanart': 'https://link.to/tvshow/fanart',  # TV show fanart
-        'tvshow.landscape': 'https://link.to/tvshow/landscape',  # TV show landscape
-        'tvshow.poster': 'https://link.to/tvshow/poster',  # TV show poster
-    }
-    season='1',  # Episode season
-    episode='1',  # Episode episode
-    showtitle='Foo bar',  # TV show title
-    plot='Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',  # Episode plot
-    playcount=0,  # Number of times the episode was played
-    rating=5,  # Episode rating
-    firstaired='2020-02-14',  # Episode aired date
-    runtime=2230,  # Total episode length in seconds (optional)
-)
-```
-
-## `play_url` vs `play_info`
-There are two ways to make Up Next initiate the next episode.
-
-### `play_url`
-This is by far the easiest way to initiate playing the next episode.
-
-The URL provided here will be used to play the next episode.
-Up Next will call this URL when the next episode is to be started.
-
-### `play_info`
-The `play_info` key is what will be sent back to your add-on and can contain any JSON.
-It should contain information that allows your addon to playback the next episode
-
-That may be as simple as:
-
-```python
-play_info = dict(
-    item_id=next_item_details.id,
-)
-```
-
-Or more complicated such as:
-
-```python
-play_info = dict(
-    item_id=next_item_details.id,
-    auto_resume=False,
-    force_transcode=False,
-)
-```
-
-The choice is yours, the `play_info` data is what gets [returned](#responding-to-play) to your add-on when playback is requested.
-
-
-## `notification_time` vs `notification_offset` *(optional)*
-Some addons may know exactly when the notification should be shown (eg. they are aware of when the credits start)
-This notification time (in seconds before the end) can be sent across with the data.
-
-```python
-notification_time = 30  # NOTE: Popup happens 30 seconds before the end of the current episode
-```
-
-In some cases the add-on has this information as an absolute offset in the video (e.g. Netflix), in that case you can do:
-
-```python
-notification_offset = 1643  # NOTE: Popup happens at 1643 seconds into the current episode
-```
-
-## Example
+## `next_info`
+Here is an example implementation for the `next_info` data structure:
 
 ```python
 next_info = dict(
@@ -179,11 +107,80 @@ next_info = dict(
 
 > NOTE: **All** keys are mandatory even if the values are empty!
 
-## Add-on identifier
-The ```source_id``` property that is sent with the send message to AddonSignals should be a unique id (for example the addon-id) that will subsequently be used to [respond](#responding-to-play) to calls to play the next episode.
+### Episode details
+When sending information about the `current_episode` and `next_episode` to play the following structure must be provided
 
-A simple example would be: ```"plugin.video.random"```
+```python
+current_item = dict(
+    episodeid='12345',  # Unique episode id
+    tvshowid='67890',   # Unique TV show id
+    title='Lorem ipsum dolor sit amet',  # Episode title
+    art={
+        'thumb': 'https://link.to/episode/thumb',  # Episode thumb
+        'tvshow.clearart': 'https://link.to/tvshow/clearart',  # TV show clearart
+        'tvshow.clearlogo': 'https://link.to/tvshow/clearlogo',  # TV show clearlogo
+        'tvshow.fanart': 'https://link.to/tvshow/fanart',  # TV show fanart
+        'tvshow.landscape': 'https://link.to/tvshow/landscape',  # TV show landscape
+        'tvshow.poster': 'https://link.to/tvshow/poster',  # TV show poster
+    }
+    season='1',  # Episode season
+    episode='1',  # Episode episode
+    showtitle='Foo bar',  # TV show title
+    plot='Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',  # Episode plot
+    playcount=0,  # Number of times the episode was played
+    rating=5,  # Episode rating
+    firstaired='2020-02-14',  # Episode aired date
+    runtime=2230,  # Total episode length in seconds (optional)
+)
+```
 
+### `play_url` vs `play_info`
+There are two ways to make Up Next initiate the next episode.
+
+#### `play_url`
+This is by far the easiest way to initiate playing the next episode.
+
+The URL provided here will be used to play the next episode.
+Up Next will call this URL when the next episode is to be started.
+
+#### `play_info`
+The `play_info` key is what will be sent back to your add-on and can contain any JSON.
+It should contain information that allows your addon to playback the next episode
+
+That may be as simple as:
+
+```python
+play_info = dict(
+    item_id=next_item_details.id,
+)
+```
+
+Or more complicated such as:
+
+```python
+play_info = dict(
+    item_id=next_item_details.id,
+    auto_resume=False,
+    force_transcode=False,
+)
+```
+
+The choice is yours, the `play_info` data is what gets [returned](#responding-to-play) to your add-on when playback is requested.
+
+
+### `notification_time` vs `notification_offset` *(optional)*
+Some addons may know exactly when the notification should be shown (eg. they are aware of when the credits start)
+This notification time (in seconds before the end) can be sent across with the data.
+
+```python
+notification_time = 30  # NOTE: Popup happens 30 seconds before the end of the current episode
+```
+
+In some cases the add-on has this information as an absolute offset in the video (e.g. Netflix), in that case you can do:
+
+```python
+notification_offset = 1643  # NOTE: Popup happens at 1643 seconds into the current episode
+```
 
 # Responding to play
 *This only applies to an implementation using `play_info`, not when using `play_url`.*
