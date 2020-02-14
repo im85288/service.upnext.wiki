@@ -15,3 +15,4 @@ The following addons have integrated with the up next add-on. (If you do not see
 The following skins are known to have customised the look. (If you do not see your favourite here, contact your skin developer and point them at the [[Skinners]])
 
 * [Embuary](https://github.com/sualfred/skin.embuary) -- @sualfred
+* [Arctic Zephyr 2](https://github.com/jurialmunkey/skin.arctic.zephyr.2) -- @jurialmunkey
