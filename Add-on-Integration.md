@@ -12,7 +12,7 @@ Other video add-ons that provide playback of episodes can take control of the **
           - or a dictionary (`play_info`) we send back verbatim to the calling add-on
         - optionally, a `notification_time` or `notification_offset`
 
-2. *(Only when using `play_info`)*
+2. *(Only when using `play_info`)*<br/>
     During playback, **wait for a notification** from Up Next to start playing the next episode.
 
 That completes the integration!
