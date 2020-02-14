@@ -38,7 +38,7 @@ And optionally one more item:
 We recommend using standard Kodi calls for sending the JSON RPC signal. See [[example source code]] for the required python code. 
 For sending the JSON RPC signal, you would do this:
 ```python
-upnext_signal(sender='plugin.video.foobar', data=data)
+upnext_signal(sender='plugin.video.foobar', data=next_info)
 ```
 
 If you do prefer to use **AddonSignals**, you would do something like:
