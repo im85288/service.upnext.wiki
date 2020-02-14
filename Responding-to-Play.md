@@ -1,6 +1,8 @@
-At some point the up next addon will send a message instructing your addon to react to the [play-info](https://github.com/im85288/service.upnext/wiki/Play-Info) data that was supplied in the [required data](https://github.com/im85288/service.upnext/wiki/Data-to-Send)
+*This only applies to an implementation using `play_info`, not when using `play_url`.
 
-This addon will append the string **play_action** to the [source_id](https://github.com/im85288/service.upnext/wiki/Addon-Identifier) that was used when [sending](https://github.com/im85288/service.upnext/wiki/Data-to-Send) the up next data across. This assures the method name called is unique between addons. 
+At some point the up next addon will send a message instructing your addon to react to the [[play-info]] data that was supplied in the [[required data|Data to Send]]
+
+This addon will append the string **play_action** to the [[source_id|Addon Identifier]] that was used when [[sending|Data to Send]] the up next data across. This assures the method name called is unique between addons. 
 
 So with the example we used earlier we would end up with **plugin.video.random_play_action**
 
@@ -10,7 +12,7 @@ Your addon should register a listener to this event by doing something along the
 
 Where the **first** parameter must be _upnextprovider_ and the **second** parameter must be the string identified above
 
-Your `play_action` method will have the [data](https://github.com/im85288/service.upnext/wiki/Play-Info) sent from the up next addon and be called when it's time to play the episode, eg.
+Your `play_action` method will have the [[data|Play-Info]] sent from the up next addon and be called when it's time to play the episode, eg.
 
 ```def play_action(self, data):```
 
