@@ -38,15 +38,13 @@ Below we would send `next_info` to the Up Next add-on, either using an internal 
 To do so simply call this line (best done `onPlaybackStarted`):
 
 ```python
-AddonSignals.sendSignal('upnext_data', next_info, source_id='plugin.video.random')
+AddonSignals.sendSignal('upnext_data', next_info, source_id='plugin.video.foobar')
 ```
 
 Your add-on will then need to wait for this signal, and use the returned information to play the next episode.
 
 ## `source_id`
 The ```source_id``` property that is sent with the send message to AddonSignals should be a unique id (for example the addon-id) that will subsequently be used to [respond](#responding-to-play) to calls to play the next episode.
-
-A simple example would be: `plugin.video.foobar`
 
 ## `next_info`
 Here is an example implementation for the `next_info` data structure:
