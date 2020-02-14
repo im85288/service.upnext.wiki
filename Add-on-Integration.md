@@ -94,7 +94,7 @@ next_info = dict(
         runtime=next_item_details.runtime,  # NOTE: This is optional
     ),
     # NOTE: You need to provide either `play_info` or `play_url`
-    play_url='plugin://your.addon.id/play_item/' + item_id,
+    play_url='plugin://plugin.video.foobar/play_item/' + item_id,
 #    play_info=dict(
 #        item_id=next_item_details.id,
 #    ),
@@ -141,12 +141,13 @@ This is by far the easiest way to initiate playing the next episode.
 The URL provided here will be used to play the next episode.
 Up Next will call this URL when the next episode is to be started.
 
+This may be a route into your add-on like this: `plugin://your.addon.id/play_item/12345`
+
 #### `play_info`
 The `play_info` key is what will be sent back to your add-on and can contain any JSON.
 It should contain information that allows your addon to playback the next episode
 
 That may be as simple as:
-
 ```python
 play_info = dict(
     item_id=next_item_details.id,
@@ -154,7 +155,6 @@ play_info = dict(
 ```
 
 Or more complicated such as:
-
 ```python
 play_info = dict(
     item_id=next_item_details.id,
@@ -185,26 +185,23 @@ notification_offset = 1643  # NOTE: Popup happens at 1643 seconds into the curre
 
 At some point the up next addon will send a message instructing your addon to react to the [[play-info]] data that was supplied in the [required data](#data-to-send).
 
-This addon will append the string **play_action** to the [source_id](#addon-identifier) that was used when [sending](#data-to-send) the up next data across. This assures the method name called is unique between addons. 
+This addon will append the string **play_action** to the [source_id](#source_id) that was used when [sending](#data-to-send) the up next data across. This assures the method name called is unique between addons. 
 
 So with the example we used earlier we would end up with **plugin.video.random_play_action**
 
 Your addon should register a listener to this event by doing something along the lines of:
-
 ```python
 AddonSignals.registerSlot('upnextprovider', 'plugin.video.random_play_action', self.play_action)
 ```
 
 Where the **first** parameter must be _upnextprovider_ and the **second** parameter must be the string identified above
 
-Your `play_action` method will have the [data](#play-info) sent from the up next addon and be called when it's time to play the episode, eg.
-
+Your `play_action` method will have the [data](#play_info) sent from the up next addon and be called when it's time to play the episode, eg.
 ```python
 def play_action(self, data):
 ```
 
 Once the data is received playback of the next episode can proceed normally by getting the item_id, for example:
-
 ```python
 play_id = data['item_id']
 ```
