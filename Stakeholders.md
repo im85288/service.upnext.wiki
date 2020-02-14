@@ -1,5 +1,5 @@
 ## Video add-ons
-The following addons have integrated with the up next add-on. (If you do not see your favourite here, contact your add-on developer and point them at the [[Add-on Integration|Addon Integration]] section)
+The following addons have integrated with the up next add-on. (If you do not see your favourite here, contact your add-on developer and point them at the [[Add-on Integration|Integration]] section)
 
 * [Composite for Plex](https://github.com/anxdpanic/plugin.video.composite_for_plex) -- @anxdpanic
 * [DPlayNordic](https://github.com/Dis90/plugin.video.dplaynordic) -- @Dis90
