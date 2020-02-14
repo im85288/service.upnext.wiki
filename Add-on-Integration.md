@@ -187,11 +187,11 @@ At some point the up next addon will send a message instructing your addon to re
 
 This addon will append the string **play_action** to the [source_id](#source_id) that was used when [sending](#data-to-send) the up next data across. This assures the method name called is unique between addons. 
 
-So with the example we used earlier we would end up with **plugin.video.random_play_action**
+So with the example we used earlier we would end up with **plugin.video.foobar_play_action**
 
 Your addon should register a listener to this event by doing something along the lines of:
 ```python
-AddonSignals.registerSlot('upnextprovider', 'plugin.video.random_play_action', self.play_action)
+AddonSignals.registerSlot('upnextprovider', 'plugin.video.foobar_play_action', self.play_action)
 ```
 
 Where the **first** parameter must be _upnextprovider_ and the **second** parameter must be the string identified above
