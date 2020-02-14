@@ -1,7 +1,7 @@
 # Introduction
 Other video add-ons that provide playback of episodes can take control of the **Up Next** add-on by adhering to just one or two easy steps.
 
-1. On playback, send a notification:
+1. On playback, send a notification to the **Up Next** add-on:
     - as sender `plugin.video.foobar.SIGNAL` (where `plugin.video.foobar` is the ID of your add-on)
     - as message use `upnext_data`
     - as data use a base64-encoded dictionary that includes:
@@ -13,7 +13,7 @@ Other video add-ons that provide playback of episodes can take control of the **
         - optionally, a `notification_time` or `notification_offset`
 
 2. *(Only when using `play_info`)*<br/>
-    During playback, **wait for a notification** from Up Next to start playing the next episode.
+    During playback, **wait for a notification** from **Up Next** to start playing the next episode.
 
 That completes the integration!
 
@@ -22,7 +22,7 @@ That completes the integration!
 Let us know when your add-on supports **Up Next** so we can add it to [[our list|Stakeholders]].
 
 # Data to send
-The following data in JSON format should be sent to the Up Next add-on preferably as soon as playback begins.
+The following data in JSON format should be sent to the **Up Next** add-on preferably as soon as playback begins.
 
 This information should only be sent when the current item being played is an episode and there is an episode to watch next for that tv show.
 
@@ -34,7 +34,7 @@ The JSON object must contain three items:
 And optionally one more item:
 - `notification_time` or `notification_offset` *- influences the exact timing when to start the popup*
 
-Below we would send `next_info` to the Up Next add-on, either using an internal implementation or using Addon Signals.
+Below we would send `next_info` to the **Up Next** add-on, either using an internal implementation or using Addon Signals.
 To do so simply call this line (best done `onPlaybackStarted`):
 
 ```python
@@ -44,7 +44,7 @@ AddonSignals.sendSignal('upnext_data', next_info, source_id='plugin.video.foobar
 Your add-on will then need to wait for this signal, and use the returned information to play the next episode.
 
 ## `source_id`
-The ```source_id``` property that is sent with the send message to AddonSignals should be a unique id (for example the addon-id) that will subsequently be used to [respond](#responding-to-play) to calls to play the next episode.
+The ```source_id``` property that is sent with the send message to AddonSignals should be a unique id (for example the add-on id) that will subsequently be used to [respond](#responding-to-play) to calls to play the next episode.
 
 ## `next_info`
 Here is an example implementation for the `next_info` data structure:
@@ -133,19 +133,19 @@ current_item = dict(
 ```
 
 ### `play_url` vs `play_info`
-There are two ways to make Up Next initiate the next episode.
+There are two ways to make **Up Next** initiate the next episode.
 
 #### `play_url`
 This is by far the easiest way to initiate playing the next episode.
 
 The URL provided here will be used to play the next episode.
-Up Next will call this URL when the next episode is to be started.
+The **Up Next** add-on will call this URL when the next episode is to be started.
 
-This may be a route into your add-on like this: `plugin://your.addon.id/play_item/12345`
+This may be a route into your add-on like this: `plugin://plugin.video.foobar/play_item/12345`
 
 #### `play_info`
 The `play_info` key is what will be sent back to your add-on and can contain any JSON.
-It should contain information that allows your addon to playback the next episode
+It should contain information that allows your add-on to playback the next episode
 
 That may be as simple as:
 ```python
@@ -167,7 +167,7 @@ The choice is yours, the `play_info` data is what gets [returned](#responding-to
 
 
 ### `notification_time` vs `notification_offset` *(optional)*
-Some addons may know exactly when the notification should be shown (eg. they are aware of when the credits start)
+Some add-ons may know exactly when the notification should be shown (eg. they are aware of when the credits start)
 This notification time (in seconds before the end) can be sent across with the data.
 
 ```python
@@ -181,27 +181,33 @@ notification_offset = 1643  # NOTE: Popup happens at 1643 seconds into the curre
 ```
 
 # Responding to play
-*This only applies to an implementation using `play_info`, not when using `play_url`.*
+When the user selected to watch the next episode, or when the current episode has ended and the default action is to play the next episode, the time has come to initiate that next episode.
 
-At some point the up next addon will send a message instructing your addon to react to the [[play-info]] data that was supplied in the [required data](#data-to-send).
+## When using `play_url`
+The **Up Next** add-on will call the URL specified as `play_url`. This typically routes into your add-on again and call the function that is used for playing an episode based on the information provided in the URL.
 
-This addon will append the string **play_action** to the [source_id](#source_id) that was used when [sending](#data-to-send) the up next data across. This assures the method name called is unique between addons. 
+The add-on can implement how this is taken care of as it pleases.
+
+## When using `play_info`
+The **Up Next** add-on will send a message instructing your add-on to react to the [play-info](#play_info) data that was supplied in the [required data](#data-to-send).
+
+It will append the string **play_action** to the [source_id](#source_id) that was used when [sending](#data-to-send) the **Up Next** data across. This assures the method name called is unique between add-ons. 
 
 So with the example we used earlier we would end up with **plugin.video.foobar_play_action**
 
-Your addon should register a listener to this event by doing something along the lines of:
+Your add-on should register a listener to this event by doing something along the lines of:
 ```python
 AddonSignals.registerSlot('upnextprovider', 'plugin.video.foobar_play_action', self.play_action)
 ```
 
-Where the **first** parameter must be _upnextprovider_ and the **second** parameter must be the string identified above
+Where the **first** parameter must be `upnextprovider` and the **second** parameter must be the string identified above.
 
-Your `play_action` method will have the [data](#play_info) sent from the up next addon and be called when it's time to play the episode, eg.
+Your `play_action` method will have the [data](#play_info) sent from the **Up Next** add-on and be called when it is time to play the episode, eg.
 ```python
 def play_action(self, data):
 ```
 
-Once the data is received playback of the next episode can proceed normally by getting the item_id, for example:
+Once the data is received playback of the next episode can proceed normally by getting the `item_id`, for example:
 ```python
 play_id = data['item_id']
 ```
