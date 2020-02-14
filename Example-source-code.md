@@ -26,25 +26,9 @@ def notify(sender, message, data):
         return False
     return True
 
-def jsonrpc(*args, **kwargs):
+def jsonrpc(**kwargs):
     """Perform JSONRPC calls"""
     from json import dumps, loads
-
-    # We do not accept both args and kwargs
-    if args and kwargs:
-        xbmc.log('Wrong use of jsonrpc()', 4)
-        return None
-
-    # Process a list of actions
-    if args:
-        for (idx, cmd) in enumerate(args):
-            if cmd.get('id') is None:
-                cmd.update(id=idx)
-            if cmd.get('jsonrpc') is None:
-                cmd.update(jsonrpc='2.0')
-        return loads(xbmc.executeJSONRPC(dumps(args)))
-
-    # Process a single action
     if kwargs.get('id') is None:
         kwargs.update(id=0)
     if kwargs.get('jsonrpc') is None:
