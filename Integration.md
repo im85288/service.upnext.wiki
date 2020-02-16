@@ -46,7 +46,8 @@ If you do prefer to use **AddonSignals**, you would do something like:
 AddonSignals.sendSignal('upnext_data', next_info, source_id='plugin.video.foobar')
 ```
 
-> NOTE: Sending this JSONRPC signal is best done from `onPlaybackStarted`.
+> NOTE: Sending this JSONRPC signal is best done from `onAVStarted()` on a Player instance.
+> For Kodi v17, you can call `onAVStarted()` from `onPlaybackStarted()` as a workaround.
 
 Your add-on will then need to support [a callback mechanism](#responding-to-play) to start playing the next episode.
 
