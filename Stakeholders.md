@@ -19,5 +19,5 @@ The following skins are known to have customised the look. (If you do not see yo
 * [AppTV](https://github.com/wyrm65/skin.apptv) -- @wyrm65
 * [Arctic Zephyr 2](https://github.com/jurialmunkey/skin.arctic.zephyr.2) -- @jurialmunkey
 * [Embuary](https://github.com/sualfred/skin.embuary) -- @sualfred
-- [Eminence 2 MOD](https://github.com/Alanon202/skin.eminence.2.mod) -- @Alanon202
+* [Eminence 2 MOD](https://github.com/Alanon202/skin.eminence.2.mod) -- @Alanon202
 * [Rapier](https://github.com/gade01/Rapier) -- @gade01
