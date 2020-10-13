@@ -9,8 +9,9 @@ The following addons have integrated with the up next add-on. (If you do not see
 * [Netflix](https://github.com/CastagnaIT/plugin.video.netflix) -- @CastagnaIT
 * [Plex Kodi Connect](https://github.com/croneter/PlexKodiConnect) -- @croneter
 * [Rutuu](https://github.com/Dis90/plugin.video.ruutu) -- @Dis90
-* [VRT NU](https://github.com/pietje666/plugin.video.vrt.nu) -- @mediaminister, @dagwieers
-* [VTM GO](https://github.com/michaelarnauts/plugin.video.vtm.go) -- @michaelarnauts
+* [Streamz](https://github.com/add-ons/plugin.video.streamz) -- @michaelarnauts
+* [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu) -- @mediaminister, @dagwieers
+* [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- @michaelarnauts
 
 ## Skins
 The following skins are known to have customised the look. (If you do not see your favourite here, contact your skin developer and point them at the [[Skinners]])
