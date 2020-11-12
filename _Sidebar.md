@@ -11,5 +11,6 @@
 - [[Testing]]
 
 **Development**
+- [[Design]]
 - [[Ideas]]
 - [[Translations]]
