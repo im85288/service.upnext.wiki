@@ -45,9 +45,8 @@ When any of the windows are showing the following window home property will be f
 
 * Even if some propertys are'nt set for some missing infolabels you can workaround them via
 
-> VideoPlayer.Offset(1).*listitem
+>    VideoPlayer.Offset(1).*listitem
+>    e.g. : $INFO[VideoPlayer.Offset(1).studio]  $INFO[VideoPlayer.Offset(1).dbid]  $INFO[VideoPlayer.Offset(1).mpaa]  
 
-    * as this labels will be filled when the service  runs the playlist.add() function ( and naturally just if those are returned by json )    
-
-    * e.g. : $INFO[VideoPlayer.Offset(1).studio]  $INFO[VideoPlayer.Offset(1).dbid]  $INFO[VideoPlayer.Offset(1).mpaa]    
+    * as this labels will be filled when the service  runs the playlist.add() function ( and naturally just if those are returned by json )      
    
