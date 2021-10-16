@@ -47,9 +47,5 @@ When any of the windows are showing the following window home property will be f
 
 >    VideoPlayer.Offset(1).*listitem
     * as this labels will be filled when the service  runs the playlist.add() function ( and naturally just if they are returned by via json )
-
-    * e.g.
-       >        $INFO[VideoPlayer.Offset(1).studio]
-       >        $INFO[VideoPlayer.Offset(1).dbid]
-       >        $INFO[VideoPlayer.Offset(1).mpaa]
+    * e.g. :   $INFO[VideoPlayer.Offset(1).studio]   ,   $INFO[VideoPlayer.Offset(1).dbid]   ,   $INFO[VideoPlayer.Offset(1).mpaa]
    
