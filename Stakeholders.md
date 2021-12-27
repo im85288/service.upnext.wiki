@@ -2,13 +2,12 @@
 The following addons have integrated with the up next add-on. (If you do not see your favourite here, contact your add-on developer and point them at the [[Add-on Integration|Integration]] section)
 
 * [Composite for Plex](https://github.com/anxdpanic/plugin.video.composite_for_plex) -- @anxdpanic
-* [DPlayNordic](https://github.com/Dis90/plugin.video.dplaynordic) -- @Dis90
+* [discovery+](https://github.com/Dis90/plugin.video.discoveryplus) -- @Dis90
 * [EmbyCon](https://github.com/faush01/plugin.video.embycon) -- @faush01
 * [Emby For Kodi](https://github.com/MediaBrowser/plugin.video.emby) -- @angelblue05
 * [JellyFin](https://github.com/jellyfin/jellyfin-kodi)
 * [Netflix](https://github.com/CastagnaIT/plugin.video.netflix) -- @CastagnaIT
 * [Plex Kodi Connect](https://github.com/croneter/PlexKodiConnect) -- @croneter
-* [Rutuu](https://github.com/Dis90/plugin.video.ruutu) -- @Dis90
 * [Streamz](https://github.com/add-ons/plugin.video.streamz) -- @michaelarnauts
 * [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu) -- @mediaminister, @dagwieers
 * [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- @michaelarnauts
