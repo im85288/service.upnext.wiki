@@ -1,0 +1,1 @@
+loonatics empire kodi addon has an option to use upnext integration but only saying will only work with upnext v1.0.1 could you make this work with latest version please
