@@ -31,8 +31,9 @@ The JSON object must contain three items:
 - `next_episode` *- information about the next episode to be played, see [Episode Details](#episode-details)*
 - `play_info` or `play_url` *- information on how to play the next episode*
 
-And optionally one more item:
+And optionally:
 - `notification_time` or `notification_offset` *- influences the exact timing when to start the popup*
+- `skip_segments` *- intros and recaps the user can skip, see [`skip_segments`](#skip_segments-optional)*
 
 ## Sending data to Up Next
 We recommend using standard Kodi calls for sending the JSON RPC signal. See [[example source code]] for the required python code. 
@@ -108,6 +109,7 @@ next_info = dict(
 #    ),
     notification_time=notification_time,  # NOTE: This is optional
 #    notification_offset=notification_offset,
+#    skip_segments=[dict(kind='intro', start=60, end=120)],  # NOTE: This is optional
 )
 ```
 
@@ -187,6 +189,24 @@ In some cases the add-on has this information as an absolute offset in the video
 ```python
 notification_offset = 1643  # NOTE: Popup happens at 1643 seconds into the current episode
 ```
+
+### `skip_segments` *(optional)*
+If the add-on knows where the intro or recap of the current episode is, it can send those ranges and **Up Next** shows a **Skip intro** / **Skip recap** button while playback is inside one of them. Pressing OK jumps to the end of the range, Back hides the button for that range.
+
+```python
+skip_segments = [
+    dict(kind='recap', start=0, end=45),   # NOTE: Seconds into the current episode
+    dict(kind='intro', start=60, end=120),
+]
+```
+
+- `kind` is `intro` or `recap`; other kinds are ignored. Credits are handled by the Up Next popup, so use `notification_offset` for those.
+- `start` and `end` are seconds into the current episode, `start` must be given (0 is fine) and lower than `end`.
+- A kind may occur more than once; each range is skipped on its own, never the gap between two.
+- Missing or malformed entries are ignored, and add-ons that don't send `skip_segments` see no change.
+- Users can turn the button off, or have intros and recaps skipped automatically, in the **Up Next** settings under *Behaviour*.
+
+> NOTE: `skip_segments` is supported from **Up Next** v1.3.0.
 
 # Responding to play
 When the user selected to watch the next episode, or when the current episode has ended and the default action is to play the next episode, the time has come to initiate that next episode.

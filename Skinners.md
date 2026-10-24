@@ -1,9 +1,10 @@
-There are four skin xml files
+There are five skin xml files
 
 1. [script-upnext-upnext.xml](https://github.com/im85288/service.upnext/blob/master/resources/skins/default/1080i/script-upnext-upnext.xml)
 2. [script-upnext-upnext-simple.xml](https://github.com/im85288/service.upnext/blob/master/resources/skins/default/1080i/script-upnext-upnext-simple.xml)
 3. [script-upnext-stillwatching.xml](https://github.com/im85288/service.upnext/blob/master/resources/skins/default/1080i/script-upnext-stillwatching.xml)
 4. [script-upnext-stillwatching-simple.xml](https://github.com/im85288/service.upnext/blob/master/resources/skins/default/1080i/script-upnext-stillwatching-simple.xml)
+5. [script-upnext-skip.xml](https://github.com/im85288/service.upnext/blob/master/resources/skins/default/1080i/script-upnext-skip.xml) *(Skip intro / Skip recap button, from v1.3.0)*
 
 Simply copy the versions you want to adjust to your skin folder and adjust it how you like it.
 
@@ -25,6 +26,11 @@ When any of the windows are showing the following window home property will be f
     * 3012 - Continue Watching Button
     * 3013 - Cancel Button
     * 3014 - Progress Control Timer Countdown
+
+* `script-upnext-skip.xml` *(from v1.3.0)*
+    * 3010 - Skip Button, shown while playback is inside an intro or recap the add-on marked
+    * Window.Property(label) - the button text, *Skip intro* or *Skip recap*
+    * A **Test Skip button** entry in the developer settings shows it for 10 seconds
           
 * Various Window Propertys are available including
     * Window.Property(fanart) - tvshow fanart
@@ -42,6 +48,11 @@ When any of the windows are showing the following window home property will be f
     * Window.Property(rating) - episode rating
     * Window.Property(seasonepisode) - season/episode
     * Window.Property(playcount) - playcount    
+
+* While the Up Next popup counts down during the credits *(the optional credits delay, from v1.2.2)*
+    * Window.Property(credits_countdown) - `true` while the credits countdown is running
+    * Window.Property(credits_remaining) - seconds left before the next episode starts
+    * Window.Property(remaining) - the same countdown, zero-padded, for the numbered icons
 
 * Even if some propertys are'nt set for some missing infolabels you can workaround them via
 
